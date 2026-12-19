@@ -1,0 +1,1903 @@
+[
+  {
+    "id": "bb-ad-2016-q01",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Tense & Sequence of Tense",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 158,
+    "question": "Out of four options, choose the one which best replaces the highlighted phrase: At the end of the play about women's liberation, the leading lady cautioned the audience not to judge womanhood by the way *she dresses*.",
+    "options": [
+      "she dresses",
+      "she dressed",
+      "it dresses",
+      "they dressed"
+    ],
+    "correctIndex": 1,
+    "explanation": "প্রধান ক্রিয়া 'cautioned' Past Tense হওয়ায় Sequence of Tense অনুযায়ী পরের অংশেও Past Tense (she dressed) বসবে বলে বইয়ে উত্তর B (she dressed) দেওয়া হয়েছে। তবে সমাধান অংশে উল্লেখ আছে যে মঞ্চে আরও নারী চরিত্র থাকায় 'she'-এর পরিবর্তে বহুবচন 'they' (অর্থাৎ they dressed — অপশন D) ব্যবহার করাও প্রাসঙ্গিক।",
+    "pdfPageRef": "পৃ. ১৫৮ (বই পৃ. ৬৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q02",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "topic": "Pronoun & Determiner",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 158,
+    "question": "Out of four options, choose the one which best replaces the highlighted phrase: As no one knows the truth *as fully as him, no one but him* can provide the testimony.",
+    "options": [
+      "as fully as his, no one but him",
+      "as fully as he, no one but him",
+      "as fully as he does, not one but he",
+      "as fully as he does, no one but he alone"
+    ],
+    "correctIndex": 1,
+    "explanation": "১ম অংশে 'as fully as'-এর পর তুলনা বোঝাতে Subjective pronoun 'he' বসে (him নয়)। ২য় অংশে 'but' Preposition হিসেবে ব্যবহৃত হওয়ায় এরপর Objective case 'him' বসে। তাই সঠিক রূপ: as fully as he, no one but him।",
+    "pdfPageRef": "পৃ. ১৫৮ (বই পৃ. ৬৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q03",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Tense & Sequence of Tense",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 158,
+    "question": "Out of four options, choose the one which best replaces the highlighted phrase: His speech was optimistic, but at the end of it he *stroke a note of caution*.",
+    "options": [
+      "strokes a note of caution",
+      "strut for a note of caution",
+      "striked a note of caution",
+      "struck a note of caution"
+    ],
+    "correctIndex": 3,
+    "explanation": "বাক্যের প্রথম অংশ 'His speech was optimistic' Past Indefinite Tense-এ আছে। তাই 'strike'-এর Past form 'struck' বসবে ('strike a note of caution' অর্থ সতর্কবার্তা দেওয়া)।",
+    "pdfPageRef": "পৃ. ১৫৮ (বই পৃ. ৬৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q04",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Tense & Sequence of Tense",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 158,
+    "question": "Out of four options, choose the one which best replaces the highlighted phrase: *Men have been known* how important the sun is to them.",
+    "options": [
+      "Men have been knowing",
+      "Men have to know long",
+      "Men had long known",
+      "Men have long known"
+    ],
+    "correctIndex": 3,
+    "explanation": "চিরন্তন সত্য ও দীর্ঘদিন ধরে জানা বিষয় বোঝাতে 'know' verb-এর continuous রূপ হয় না; বরং Present Perfect রূপ 'Men have long known' ব্যবহৃত হয়।",
+    "pdfPageRef": "পৃ. ১৫৮ (বই পৃ. ৬৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q05",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Right Form of Verbs & Conditionals",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 158,
+    "question": "Out of four options, choose the one which best replaces the highlighted phrase: Please give him medicines *if his temperature will rise*.",
+    "options": [
+      "if his temperature will arise",
+      "if his temperature would rise",
+      "if his temperature rises",
+      "unless his temperature rises"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্রধান অংশ 'Please give him medicines' Imperative/Present হওয়ায় Zero/First Conditional নিয়মানুযায়ী 'if'-যুক্ত clause-এ Present Indefinite Tense (if his temperature rises) বসবে।",
+    "pdfPageRef": "পৃ. ১৫৮–১৫৯ (বই পৃ. ৬৯–৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q06",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word that conveys the SAME meaning as: MELEE",
+    "options": [
+      "kindness",
+      "brawl",
+      "simple song",
+      "primitive dance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Melee অর্থ ঝগড়া, বিবাদ বা হাতাহাতি। প্রদত্ত অপশনগুলোর মধ্যে Brawl অর্থও ঝগড়া বা বিবাদ।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q07",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word that conveys the SAME meaning as: LIMPID",
+    "options": [
+      "moist",
+      "dear",
+      "transparent",
+      "dark"
+    ],
+    "correctIndex": 2,
+    "explanation": "Limpid অর্থ স্বচ্ছ, নির্মল বা পরিষ্কার; এর সঠিক সমার্থক শব্দ Transparent।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q08",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word that conveys the SAME meaning as: OBTUSE",
+    "options": [
+      "difficult",
+      "interfering",
+      "blunt",
+      "concealed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Obtuse অর্থ ভোঁতা, স্থূলবুদ্ধি বা বোকা। এর সমার্থক শব্দ Blunt (ভোঁতা)। Interfering অর্থ অন্যের ব্যাপারে নাক গলানো, Concealed অর্থ গোপন।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q09",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word that conveys the SAME meaning as: MYSTICAL",
+    "options": [
+      "imaginary",
+      "vague",
+      "prophetic",
+      "spiritually symbolic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mystical অর্থ দুর্বোধ্য, রহস্যময় বা আধ্যাত্মিক প্রতীকী। তাই সঠিক সমার্থক শব্দ spiritually symbolic (আধ্যাত্মিক সংকেতপূর্ণ)।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q10",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word that conveys the SAME meaning as: OSTENTATION",
+    "options": [
+      "protruding",
+      "wealthy",
+      "decorative",
+      "Showy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ostentation অর্থ জাঁকজমক বা লোকদেখানো দম্ভ। এর সঠিক সমার্থক শব্দ Showy (চটকদার/জমকালো)।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q11",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Antonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word or phrase that is most closely OPPOSITE in meaning to: INDIGENT",
+    "options": [
+      "inferior",
+      "wealthy",
+      "subordinate",
+      "insolvent"
+    ],
+    "correctIndex": 1,
+    "explanation": "Indigent অর্থ দরিদ্র বা অভাবগ্রস্ত। এর বিপরীত শব্দ wealthy (ধনী বা সম্পদশালী)। Insolvent অর্থ দেউলিয়া।",
+    "pdfPageRef": "পৃ. ১৫৯ (বই পৃ. ৭০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q12",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Antonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 159,
+    "question": "Select the word or phrase that is most closely OPPOSITE in meaning to: SPOIL",
+    "options": [
+      "improve",
+      "blemish",
+      "destroy",
+      "blight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spoil অর্থ নষ্ট করা বা গোল্লায় যাওয়া। এর বিপরীত শব্দ improve (উন্নতি করা)। Blemish, destroy, blight সবই নেতিবাচক ধ্বংস বা ত্রুটি বোঝায়।",
+    "pdfPageRef": "পৃ. ১৫৯–১৬০ (বই পৃ. ৭০–৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q13",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Antonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Select the word or phrase that is most closely OPPOSITE in meaning to: AVARICE",
+    "options": [
+      "cupidity",
+      "conservation",
+      "indulgence",
+      "generosity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Avarice অর্থ অর্থলোভ বা লালসা। এর বিপরীত শব্দ generosity (উদারতা বা বদান্যতা)। Cupidity এর সমার্থক শব্দ।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q14",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Antonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Select the word or phrase that is most closely OPPOSITE in meaning to: INERT",
+    "options": [
+      "tight",
+      "immobile",
+      "moving",
+      "void"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inert অর্থ জড়, নিষ্ক্রিয় বা স্থির। এর বিপরীত শব্দ moving (চলমান বা সক্রিয়)। Immobile অর্থ নিশ্চল।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q15",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Antonyms",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Select the word or phrase that is most closely OPPOSITE in meaning to: TENDER",
+    "options": [
+      "difficult",
+      "leonine",
+      "tepid",
+      "hardened"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tender অর্থ কোমল বা নরম। এর বিপরীত শব্দ hardened (শক্ত বা মজবুত)। Tepid অর্থ কুসুম কুসুম গরম।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q16",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "One-Word Substitution & Analogy",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Choose the one that can be substituted for the given words/phrase: Animals who eat flesh of another animal",
+    "options": [
+      "maneater",
+      "beast",
+      "carnivorous",
+      "cannibal"
+    ],
+    "correctIndex": 2,
+    "explanation": "যে প্রাণী অন্য প্রাণীর মাংস খায় তাকে Carnivorous (মাংসাশী) বলে। Cannibal হলো স্বজাতিভোজী/নরমাংসভোজী।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q17",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "One-Word Substitution & Analogy",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Choose the one that can be substituted for the given words/phrase: Cessation of arms before a formal treaty is signed during war",
+    "options": [
+      "truce",
+      "armistice",
+      "accord",
+      "retreat"
+    ],
+    "correctIndex": 0,
+    "explanation": "যুদ্ধ চলাকালীন আনুষ্ঠানিক চুক্তি স্বাক্ষরের আগে সাময়িক অস্ত্রবিরতিকে Truce বলে। Armistice হলো যুদ্ধবিরতির আনুষ্ঠানিক বা পরিণত চুক্তি।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q18",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "One-Word Substitution & Analogy",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Choose the one that can be substituted for the given words/phrase: Something that becomes outdated",
+    "options": [
+      "old",
+      "ancient",
+      "obsolete",
+      "useless"
+    ],
+    "correctIndex": 2,
+    "explanation": "যা সময়ের সাথে অপ্রচলিত বা সেকেলে হয়ে গেছে তাকে Obsolete বলে।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q19",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "One-Word Substitution & Analogy",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Choose the one that can be substituted for the given words/phrase: Official misconduct",
+    "options": [
+      "malefactor",
+      "malfeasance",
+      "maltreatment",
+      "maladministration"
+    ],
+    "correctIndex": 1,
+    "explanation": "সরকারি দায়িত্বে বেআইনি কাজ বা অসদাচরণকে Malfeasance বলে। Maladministration হলো কুশাসন এবং Malefactor হলো অপরাধী/অপকারী।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q20",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "One-Word Substitution & Analogy",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 160,
+    "question": "Choose the one that can be substituted for the given words/phrase: Likely to break apart easily",
+    "options": [
+      "breakable",
+      "thin",
+      "brittle",
+      "harsh"
+    ],
+    "correctIndex": 2,
+    "explanation": "সহজেই ভেঙে যায় বা ভঙ্গুর এমন বোঝাতে Brittle ব্যবহৃত হয়।",
+    "pdfPageRef": "পৃ. ১৬০ (বই পৃ. ৭১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q21",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা–",
+    "options": [
+      "রবীন্দ্রনাথ ঠাকুর",
+      "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+      "মানিক বন্দ্যোপাধ্যায়",
+      "কাজী নজরুল ইসলাম"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘প্রাগৈতিহাসিক’ (১৯৩৭) গল্পের রচয়িতা মানিক বন্দ্যোপাধ্যায়। ভিক্ষুকদের জীবন-চরিত নিয়ে রচিত এ গল্পের প্রধান চরিত্র ‘ভিখু’ ও ‘পাঁচি’।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q22",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "‘চাষাভুষার কাব্য’ কার রচনা?",
+    "options": [
+      "নির্মলেন্দু গুণ",
+      "শামসুর রাহমান",
+      "সৈয়দ শামসুল হক",
+      "আহমদ ছফা"
+    ],
+    "correctIndex": 0,
+    "explanation": "‘চাষাভুষার কাব্য’ (১৯৮১) কবি নির্মলেন্দু গুণের রচিত কাব্যগ্রন্থ। তাঁর অন্যান্য কাব্যগ্রন্থ: প্রেমাংশুর রক্ত চাই (১৯৭০), না প্রেমিক না বিপ্লবী (১৯৭২), শিয়রে বাংলাদেশ (১৯৯৮), প্রিয়কাব্য (২০০৬)।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q23",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "রবীন্দ্রনাথ ও নজরুল",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "নিচের কোন গ্রন্থ রবীন্দ্রনাথ ঠাকুর রচিত নয়?",
+    "options": [
+      "বলাকা",
+      "সোনার তরী",
+      "দোলনচাঁপা",
+      "মানসী"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘দোলনচাঁপা’ (১৯২৩) কাজী নজরুল ইসলামের রচিত কাব্যগ্রন্থ (১৯টি কবিতার সংকলন, প্রথম কবিতা ‘আজ সৃষ্টি সুখের উল্লাসে’)। বলাকা, সোনার তরী ও মানসী রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q24",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "topic": "শুদ্ধ বানান ও প্রমিত রূপ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "নিচের কোন বানানগুচ্ছ শুদ্ধ?",
+    "options": [
+      "সমিচিন, বাল্মিকি",
+      "সমিচীন, বাল্মিকী",
+      "সমীচীন, বাল্মীকি",
+      "সমিচীন, বাল্মীকি"
+    ],
+    "correctIndex": 2,
+    "explanation": "শুদ্ধ বানান: ‘সমীচীন’ (দুটিই দীর্ঘ ঈ-কার ‘ী’) এবং ‘বাল্মীকি’ (প্রথমটি দীর্ঘ ঈ-কার ‘ী’ ও পরেরটি হ্রস্ব ই-কার ‘ি’)।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q25",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "topic": "প্রকৃতি-প্রত্যয় ও দ্বিরুক্ত শব্দ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "‘মিতালি’ কোন প্রকৃতির শব্দ?",
+    "options": [
+      "যৌগিক",
+      "রূঢ়ি",
+      "যোগরূঢ়",
+      "অব্যয়"
+    ],
+    "correctIndex": 0,
+    "explanation": "যেসব সাধিত শব্দের ব্যুৎপত্তিগত অর্থ ও প্রচলিত অর্থের মধ্যে মিল থাকে সেগুলো যৌগিক শব্দ। যেমন: মিতালি (মিত+আলি), মধুর, পাঠক, নায়ক, নয়ন, কর্তব্য।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q26",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "‘বিষাদ-সিন্ধু’ উপন্যাসের নায়কের নাম কী?",
+    "options": [
+      "ইমাম হোসেন",
+      "ইমাম হাসান",
+      "সীমার",
+      "এজিদ"
+    ],
+    "correctIndex": 3,
+    "explanation": "সাহিত্যিক দৃষ্টিকোণ থেকে মীর মশাররফ হোসেনের ‘বিষাদ-সিন্ধু’ উপন্যাসের শুরু থেকে শেষ পর্যন্ত এজিদের মনের অন্তর্দাহন ও কর্মকাণ্ড প্রাধান্য পাওয়ায় এজিদকেই উপন্যাসের নায়ক বলা হয়।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q27",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 161,
+    "question": "‘ও কি গাড়িয়াল ভাই কত রব আমি পন্থের দিকে চাইয়া রে’– কোন ধরনের গান?",
+    "options": [
+      "চটকা গান",
+      "ভাটিয়ালি",
+      "ভাওয়াইয়া",
+      "ঝুমুর গান"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘ও কি গাড়িয়াল ভাই’ হলো বাংলাদেশের রংপুর অঞ্চলের বিখ্যাত ভাওয়াইয়া গান (আব্বাসউদ্দীন আহমদের কণ্ঠে জনপ্রিয়)। অন্যদিকে ভাটিয়ালি ময়মনসিংহ ও সিলেট অঞ্চলের গান।",
+    "pdfPageRef": "পৃ. ১৬১ (বই পৃ. ৭২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q28",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বিপরীতার্থক শব্দ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘ক্ষীয়মাণ’ এর বিপরীত শব্দ?",
+    "options": [
+      "বর্ধিষ্ণু",
+      "বর্ধমান",
+      "বৃদ্ধিপ্রাপ্ত",
+      "বৃহৎ"
+    ],
+    "correctIndex": 1,
+    "explanation": "‘ক্ষীয়মাণ’ এর বিপরীত শব্দ ‘বর্ধমান’। অনুরূপভাবে ‘ক্ষয়িষ্ণু’ এর বিপরীত ‘বর্ধিষ্ণু’ এবং ‘ক্ষুদ্র’ এর বিপরীত ‘বৃহৎ’।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q29",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "মুক্তিযুদ্ধ ও আধুনিক উপন্যাস-নাটক",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘মানচিত্র’ নাটক কে রচনা করেন?",
+    "options": [
+      "সেলিম আল-দীন",
+      "আনিস চৌধুরী",
+      "নুরুল মোমেন",
+      "শাহেদ আলী"
+    ],
+    "correctIndex": 1,
+    "explanation": "‘মানচিত্র’ নাটকের রচয়িতা আনিস চৌধুরী। সেলিম আল-দীনের নাটক: মুনতাসীর ফ্যান্টাসি, কেরামত মঙ্গল, কীর্তনখোলা, চাকা, হাত হদাই। নুরুল মোমেনের নাটক: রূপান্তর, নেমেসিস।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q30",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘জীবন-প্রভাত’ কোন ধরনের উপন্যাস?",
+    "options": [
+      "সামাজিক",
+      "প্রেমের",
+      "ঐতিহাসিক",
+      "আধ্যাত্মিক"
+    ],
+    "correctIndex": 2,
+    "explanation": "যশোরের কবি অবলাকান্ত মজুমদার রচিত ‘জীবন-প্রভাত’ একটি ঐতিহাসিক উপন্যাস। (এছাড়া রমেশচন্দ্র দত্তের বিখ্যাত ‘জীবন-প্রভাত’-ও ঐতিহাসিক উপন্যাস।)",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q31",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "topic": "কারক ও বিভক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘কাননে কুসুম কলি সকলি ফুটিল’– এই বাক্যে ‘কাননে’ কোন কারকে কোন বিভক্তি?",
+    "options": [
+      "কর্মে ৭মী",
+      "অপাদানে ৭মী",
+      "অধিকরণে ৭মী",
+      "করনে ৭মী"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘কানন’ অর্থ বাগান, যা স্থান নির্দেশ করছে। ক্রিয়া সম্পাদনের স্থান বোঝানোয় এটি অধিকরণ কারক এবং ‘এ’ বিভক্তি থাকায় সপ্তমী বিভক্তি। সুতরাং ‘অধিকরণে ৭মী’।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q32",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘কোথায় স্বর্গ কোথায় নরক কে বলে তা বহুদূর’ এই অমর পঙ্‌ক্তির রচয়িতা–",
+    "options": [
+      "জ্ঞানদাস",
+      "গোবিন্দদাস",
+      "মদনমোহন তর্কালঙ্কার",
+      "শেখ ফজলল করিম"
+    ],
+    "correctIndex": 3,
+    "explanation": "এই বিখ্যাত পঙ্‌ক্তিটি কবি শেখ ফজলল করিমের রচনা। তাঁর আরেকটি বিখ্যাত উক্তি: ‘সুন্দর হে, দাও সুন্দর জীবন হউক দূর অকল্যাণ সকল অশোভন’।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q33",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "অনূদিত গ্রন্থ ‘নিঃসঙ্গতার একশ বছর’-এর মূল লেখক–",
+    "options": [
+      "লিও তলস্তয়",
+      "রাহুল সাংকৃত্যায়ন",
+      "দস্তয়ভস্কি",
+      "গ্যাব্রিয়েল গার্সিয়া মার্কেজ"
+    ],
+    "correctIndex": 3,
+    "explanation": "‘নিঃসঙ্গতার একশ বছর’ (One Hundred Years of Solitude) উপন্যাসের মূল লেখক নোবেলজয়ী কলম্বিয়ান সাহিত্যিক গ্যাব্রিয়েল গার্সিয়া মার্কেজ।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q34",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "‘সাহিত্যের কাছে প্রত্যাশা’ কার লেখা বই?",
+    "options": [
+      "আহমদ রফিক",
+      "বদরুদ্দীন উমর",
+      "যতীন সরকার",
+      "সিরাজুল ইসলাম চৌধুরী"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘সাহিত্যের কাছে প্রত্যাশা’ প্রবন্ধগ্রন্থটির লেখক প্রখ্যাত প্রাবন্ধিক ও গবেষক যতীন সরকার।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q35",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "মাক্সিম গোর্কির ‘মা’ মূল কোন ভাষায় রচিত?",
+    "options": [
+      "ইংরেজি",
+      "রুশ",
+      "ফরাসি",
+      "স্পেনিশ"
+    ],
+    "correctIndex": 1,
+    "explanation": "বিখ্যাত ‘মা’ (Mother) উপন্যাসটি মাক্সিম গোর্কি মূলত রুশ ভাষায় রচনা করেন।",
+    "pdfPageRef": "পৃ. ১৬২ (বই পৃ. ৭৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q36",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "সংখ্যা পদ্ধতি ও মৌলিক সংখ্যা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 162,
+    "question": "The smallest 6-digit number exactly divisible by 111 is:",
+    "options": [
+      "111111",
+      "110011",
+      "100011",
+      "110101"
+    ],
+    "correctIndex": 2,
+    "explanation": "৬ অঙ্কের ক্ষুদ্রতম সংখ্যা 100000-কে 111 দিয়ে ভাগ করলে ভাগশেষ থাকে 100। তাই নিঃশেষে বিভাজ্য করতে আরও (111 − 100) = 11 যোগ করতে হবে। নির্ণেয় সংখ্যা = 100000 + 11 = 100011।",
+    "pdfPageRef": "পৃ. ১৬২–১৬৩ (বই পৃ. ৭৩–৭৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q37",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "ল.সা.গু ও গ.সা.গু",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 163,
+    "question": "The ratio of two numbers is 3 : 4 and their H.C.F. is 4. Their L.C.M. is:",
+    "options": [
+      "12",
+      "16",
+      "24",
+      "48"
+    ],
+    "correctIndex": 3,
+    "explanation": "সংখ্যাদ্বয় = (৩×৪) = ১২ ও (৪×৪) = ১৬। আমরা জানি, ল.সা.গু. = অনুপাতের গুণফল × গ.সা.গু. = ৩ × ৪ × ৪ = ৪৮।",
+    "pdfPageRef": "পৃ. ১৬৩ (বই পৃ. ৭৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q38",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "ভগ্নাংশ ও দশমিক",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 163,
+    "question": "What decimal of an hour is a second?",
+    "options": [
+      "0.0025",
+      "0.0256",
+      "0.00027",
+      "0.000126"
+    ],
+    "correctIndex": 2,
+    "explanation": "১ ঘণ্টা = ৬০ × ৬০ = ৩৬০০ সেকেন্ড। সুতরাং ১ সেকেন্ড = ১/৩৬০০ ঘণ্টা ≈ 0.00027 ঘণ্টা (প্রায় 0.000277)।",
+    "pdfPageRef": "পৃ. ১৬৩ (বই পৃ. ৭৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q39",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "সমীকরণ ও অসমতা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 163,
+    "question": "What mathematical operation should come at the place of ‘?’ in the equation: 2 ? 6 − 12 ÷ 4 + 2 = 11.",
+    "options": [
+      "+",
+      "−",
+      "×",
+      "÷"
+    ],
+    "correctIndex": 2,
+    "explanation": "BODMAS নিয়মানুসারে ‘?’ স্থানে গুণ (×) বসালে পাই: 2 × 6 − 12 ÷ 4 + 2 = 12 − 3 + 2 = 14 − 3 = 11।",
+    "pdfPageRef": "পৃ. ১৬৩ (বই পৃ. ৭৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q40",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 164,
+    "question": "(2√27 − √75 + √12) is equal to :",
+    "options": [
+      "√3",
+      "2√3",
+      "3√3",
+      "4√3"
+    ],
+    "correctIndex": 2,
+    "explanation": "2√27 − √75 + √12 = 2√(9×3) − √(25×3) + √(4×3) = 2×3√3 − 5√3 + 2√3 = 6√3 − 5√3 + 2√3 = 3√3।",
+    "pdfPageRef": "পৃ. ১৬৪ (বই পৃ. ৭৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q41",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 164,
+    "question": "The average of five consecutive odd numbers is 61. What is the difference between the highest and lowest numbers?",
+    "options": [
+      "2",
+      "5",
+      "8",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "explanation": "৫টি ক্রমিক বিজোড় সংখ্যার গড় 61 মানে মাঝখানের ৩য় সংখ্যাটি 61। অতএব সংখ্যাগুলো: 57, 59, 61, 63, 65। সর্বোচ্চ ও সর্বনিম্ন সংখ্যার পার্থক্য = 65 − 57 = 8।",
+    "pdfPageRef": "পৃ. ১৬৪ (বই পৃ. ৭৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q42",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 164,
+    "question": "Two numbers are such that the ratio between them is 4 : 7. If each is increased by 4, the ratio becomes 3 : 5. The larger number is:",
+    "options": [
+      "36",
+      "48",
+      "56",
+      "64"
+    ],
+    "correctIndex": 2,
+    "explanation": "ধরি সংখ্যাদ্বয় 4x ও 7x। প্রশ্নমতে, (4x+4)/(7x+4) = 3/5 ⇒ 20x + 20 = 21x + 12 ⇒ x = 8। অতএব বৃহত্তর সংখ্যাটি = 7x = 7 × 8 = 56।",
+    "pdfPageRef": "পৃ. ১৬৪–১৬৫ (বই পৃ. ৭৫–৭৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q43",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "পিতা-পুত্র ও বয়স",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 165,
+    "question": "A person’s present age is two-fifth of the age of his mother. After 8 years, he will be one-half of the age of his mother. How old is the mother at present?",
+    "options": [
+      "32 years",
+      "36 years",
+      "40 years",
+      "48 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "ধরি মায়ের বর্তমান বয়স x বছর, তাহলে ব্যক্তির বয়স (2x/5) বছর। ৮ বছর পর: (2x/5 + 8) = ½(x + 8) ⇒ (2x + 40)/5 = (x + 8)/2 ⇒ 4x + 80 = 5x + 40 ⇒ x = 40 বছর।",
+    "pdfPageRef": "পৃ. ১৬৫ (বই পৃ. ৭৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q44",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "সূচক ও লগারিদম",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 165,
+    "question": "If m and n are whole numbers such that mⁿ = 121, then the value of (m − 1)ⁿ⁺¹ is:",
+    "options": [
+      "1",
+      "10",
+      "121",
+      "1000"
+    ],
+    "correctIndex": 3,
+    "explanation": "mⁿ = 121 = 11² হওয়ায় m = 11 এবং n = 2। অতএব (m − 1)ⁿ⁺¹ = (11 − 1)²⁺¹ = 10³ = 1000।",
+    "pdfPageRef": "পৃ. ১৬৫ (বই পৃ. ৭৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q45",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "শতকরা (Percentage)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 165,
+    "question": "If 25% of a number is subtracted from a second number, the second number reduces to its five-sixth. What is the ratio of the first number to the second number?",
+    "options": [
+      "1 : 3",
+      "2 : 3",
+      "3 : 2",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": "ধরি প্রথম সংখ্যা x এবং দ্বিতীয় সংখ্যা y। প্রশ্নমতে, y − 0.25x = (5/6)y ⇒ y − (5/6)y = x/4 ⇒ y/6 = x/4 ⇒ x/y = 4/6 = 2/3। অনুপাত ২ : ৩।",
+    "pdfPageRef": "পৃ. ১৬৫–১৬৬ (বই পৃ. ৭৬–৭৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q46",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "লাভ ও ক্ষতি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 166,
+    "question": "If selling price of an article is 4/3 of its cost price, the profit in the transaction is :",
+    "options": [
+      "16 2/3%",
+      "20 1/2%",
+      "25 1/2%",
+      "33 1/3%"
+    ],
+    "correctIndex": 3,
+    "explanation": "ধরি ক্রয়মূল্য 3 টাকা, তাহলে বিক্রয়মূল্য (4/3)×3 = 4 টাকা। লাভ = 1 টাকা। শতকরা লাভ = (1/3) × 100% = 33 1/3%।",
+    "pdfPageRef": "পৃ. ১৬৬ (বই পৃ. ৭৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q47",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "পিতা-পুত্র ও বয়স",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 166,
+    "question": "The ages of A and B are in the ratio 3 : 1. Fifteen years hence, the ratio will be 2 : 1. Their present ages are:",
+    "options": [
+      "30 years, 10 years",
+      "45 years, 15 years",
+      "21 years, 7 years",
+      "60 years, 20 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "ধরি A ও B-এর বর্তমান বয়স 3x ও x বছর। ১৫ বছর পর: (3x + 15)/(x + 15) = 2/1 ⇒ 3x + 15 = 2x + 30 ⇒ x = 15। সুতরাং বর্তমান বয়স ৪৫ বছর ও ১৫ বছর।",
+    "pdfPageRef": "পৃ. ১৬৬–১৬৭ (বই পৃ. ৭৭–৭৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q48",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 167,
+    "question": "Aunik, Kamal and Jamal invested Tk. 8000, Tk. 4000 and Tk. 8000 respectively in a business. Aunik left after six months. If after eight months, there was a gain of Tk. 4005, then what will be the share of Kamal?",
+    "options": [
+      "Tk. 890",
+      "Tk. 1335",
+      "Tk. 1602",
+      "Tk. 1780"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aunik : Kamal : Jamal বিনিয়োগের অনুপাত = (8000×6) : (4000×8) : (8000×8) = 48000 : 32000 : 64000 = 3 : 2 : 4। অনুপাতের যোগফল = 9। Kamal-এর লাভ = 4005 × (2/9) = 890 টাকা।",
+    "pdfPageRef": "পৃ. ১৬৭ (বই পৃ. ৭৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q49",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "ঐকিক নিয়ম ও সময়-কাজ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 167,
+    "question": "15 men take 21 days of 8 hours each to do a piece of work. How many days of 6 hours each would 21 women take, if 3 women do as much work as 2 men?",
+    "options": [
+      "18",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "৩ জন নারীর কাজ = ২ জন পুরুষের কাজ ⇒ ২১ জন নারীর কাজ = ১৪ জন পুরুষের কাজ। M₁×D₁×H₁ = M₂×D₂×H₂ ⇒ 15 × 21 × 8 = 14 × D₂ × 6 ⇒ D₂ = (15 × 21 × 8)/(14 × 6) = 30 দিন।",
+    "pdfPageRef": "পৃ. ১৬৭–১৬৮ (বই পৃ. ৭৮–৭৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q50",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "ঐকিক নিয়ম ও সময়-কাজ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 168,
+    "question": "A is 30% more efficient than B. How much time will they, working together, take to complete a job which A alone could have done in 23 days?",
+    "options": [
+      "11 days",
+      "13 days",
+      "21 days",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": "A-এর সময় 23 দিন এবং A, B-এর চেয়ে 30% বেশি দক্ষ হওয়ায় B-এর সময় লাগবে 23 × 1.3 = 29.9 দিন (≈ 30 দিন)। একত্রে করলে সময় = (23 × 29.9)/(23 + 29.9) = 13 দিন।",
+    "pdfPageRef": "পৃ. ১৬৮ (বই পৃ. ৭৯) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q51",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "নল ও চৌবাচ্চা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 168,
+    "question": "One pipe can fill a tank three times as fast as another pipe. If together the two pipes can fill the tank in 36 minutes, then the slower pipe alone will be able to fill the tank in:",
+    "options": [
+      "81 min",
+      "108 min",
+      "144 min",
+      "192 min"
+    ],
+    "correctIndex": 2,
+    "explanation": "ধরি দ্রুতগতির পাইপ x মিনিটে এবং ধীরগতির পাইপ 3x মিনিটে পূর্ণ করে। একত্রে ১ মিনিটে = 1/x + 1/(3x) = 4/(3x) অংশ। ৩৬ মিনিটে পূর্ণ হওয়ায় 36 × 4/(3x) = 1 ⇒ x = 48। অতএব ধীরগতির পাইপের সময় লাগবে 3x = 3 × 48 = 144 মিনিট।",
+    "pdfPageRef": "পৃ. ১৬৮–১৬৯ (বই পৃ. ৭৯–৮০) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q52",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "নৌকা-স্রোত ও ট্রেন-গতিবেগ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 169,
+    "question": "A person has to cover a distance of 6 km in 45 minutes. If he covers one-half of the distance in two-thirds of the total time; to cover the remaining distance in the remaining time, his speed (in km/hr) must be:",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "অর্ধেক পথ (3 km) অতিক্রম করে 45 × (2/3) = 30 মিনিটে। বাকি পথ = 3 km এবং বাকি সময় = 45 − 30 = 15 মিনিট = 1/4 ঘণ্টা। নির্ণেয় গতিবেগ = 3 / (1/4) = 12 km/hr।",
+    "pdfPageRef": "পৃ. ১৬৯–১৭০ (বই পৃ. ৮০–৮১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q53",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "নৌকা-স্রোত ও ট্রেন-গতিবেগ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 170,
+    "question": "How may seconds will a 500 meter long train take to cross a man walking with a speed of 3 km/hr in the direction of the moving train if the speed of the train is 63 km/hr?",
+    "options": [
+      "25",
+      "30",
+      "40",
+      "45"
+    ],
+    "correctIndex": 1,
+    "explanation": "একই দিকে চলায় আপেক্ষিক বেগ = (63 − 3) = 60 km/hr = 60 × (5/18) = 50/3 m/s। 500 মিটার অতিক্রম করতে সময় লাগবে = 500 / (50/3) = 30 সেকেন্ড।",
+    "pdfPageRef": "পৃ. ১৭০ (বই পৃ. ৮১) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q54",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "সরল ও চক্রবৃদ্ধি মুনাফা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 170,
+    "question": "Tk. 800 becomes Tk. 956 in 3 years at a certain rate of simple interest. If the rate of interest is increased by 4%, what amount will Tk. 800 become in 3 years?",
+    "options": [
+      "Tk. 1020.80",
+      "Tk. 1025",
+      "Tk. 1052",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "explanation": "৩ বছরে সুদ = 956 − 800 = 156 টাকা ⇒ সুদের হার = (156×100)/(800×3) = 6.5%। হার 4% বাড়লে নতুন হার = 10.5%। নতুন সুদ = (800×3×10.5)/100 = 252 টাকা। সুদাসল = 800 + 252 = 1052 টাকা।",
+    "pdfPageRef": "পৃ. ১৭০–১৭১ (বই পৃ. ৮১–৮২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q55",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "শতকরা (Percentage)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 171,
+    "question": "The percentage increase in the area of a rectangle, if each of its sides is increased by 20%, is:",
+    "options": [
+      "40%",
+      "42%",
+      "44%",
+      "46%"
+    ],
+    "correctIndex": 2,
+    "explanation": "ধারাবাহিক শতকরা বৃদ্ধির সূত্র: A + B + (A×B)/100 = 20 + 20 + (20×20)/100 = 40 + 4 = 44%।",
+    "pdfPageRef": "পৃ. ১৭১ (বই পৃ. ৮২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q56",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 171,
+    "question": "Cyclone is related to Anticyclone in the same way as Flood is related to ........... ? ...........",
+    "options": [
+      "Devastation",
+      "Havoc",
+      "River",
+      "Drought"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cyclone (ঘূর্ণিঝড়)-এর বিপরীত অবস্থা হলো Anticyclone। ঠিক তেমনি Flood (বন্যা)-এর বিপরীত প্রাকৃতিক অবস্থা হলো Drought (খরা)।",
+    "pdfPageRef": "পৃ. ১৭১ (বই পৃ. ৮২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q57",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 171,
+    "question": "Root : Stem : Branch : ?",
+    "options": [
+      "Wood",
+      "Leaf",
+      "Tree",
+      "Fertilizer"
+    ],
+    "correctIndex": 1,
+    "explanation": "গাছের ক্রম অনুযায়ী Root (শিকড়) থেকে Stem (কাণ্ড), Stem থেকে Branch (শাখা) এবং Branch থেকে Leaf (পাতা) উৎপন্ন হয়।",
+    "pdfPageRef": "পৃ. ১৭১ (বই পৃ. ৮২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q58",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 171,
+    "question": "Choose out the odd one.",
+    "options": [
+      "IMF",
+      "SAARC",
+      "UNICEF",
+      "WHO"
+    ],
+    "correctIndex": 1,
+    "explanation": "IMF, UNICEF ও WHO জাতিসংঘের অঙ্গসংগঠন/বিশেষায়িত সংস্থা; কিন্তু SAARC হলো দক্ষিণ এশিয়া মহাদেশের একটি আঞ্চলিক সহযোগিতা সংস্থা। তাই SAARC ভিন্ন।",
+    "pdfPageRef": "পৃ. ১৭১ (বই পৃ. ৮২) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q59",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "ধারা ও সংখ্যা বুদ্ধিমত্তা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 172,
+    "question": "Choose the number pair/group which is different from others.",
+    "options": [
+      "50 − 66",
+      "32 − 48",
+      "64 − 80",
+      "63 − 77"
+    ],
+    "correctIndex": 3,
+    "explanation": "প্রথম তিনটি জোড়ায় ব্যবধান −16 (50−66 = −16, 32−48 = −16, 64−80 = −16), কিন্তু 63 − 77 = −14। তাই অপশন D (63 − 77) ভিন্ন।",
+    "pdfPageRef": "পৃ. ১৭২ (বই পৃ. ৮৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q60",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "ধারা ও সংখ্যা বুদ্ধিমত্তা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 172,
+    "question": "If A = 26, SUN = 27, then CAT = ?",
+    "options": [
+      "24",
+      "27",
+      "57",
+      "58"
+    ],
+    "correctIndex": 2,
+    "explanation": "বর্ণমালার উল্টো দিক থেকে অবস্থান মান (Z=1, ..., A=26) ধরলে SUN = 8 + 6 + 13 = 27। একই নিয়মে CAT = 24 + 26 + 7 = 57।",
+    "pdfPageRef": "পৃ. ১৭২ (বই পৃ. ৮৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q61",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 172,
+    "question": "How many sons does X have?\nI. Q and U are brothers of T.\nII. R is sister of P and U.\nIII. R and T are daughters of X.",
+    "options": [
+      "Only I and II",
+      "Only II and III",
+      "All I, II and III",
+      "I, II and III together are not sufficient"
+    ],
+    "correctIndex": 3,
+    "explanation": "III থেকে R ও T হলো X-এর কন্যা; I থেকে Q ও U হলো X-এর পুত্র। কিন্তু II-তে উল্লিখিত P পুরুষ নাকি নারী তা কোনো শর্তেই স্পষ্ট নয়। তাই তিনটি তথ্য একত্রেও যথেষ্ট নয়।",
+    "pdfPageRef": "পৃ. ১৭২ (বই পৃ. ৮৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q62",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "সমীকরণ ও অসমতা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 172,
+    "question": "If A + B = 2C and C + D = 2A, then",
+    "options": [
+      "A + C = B + D",
+      "A + C = 2D",
+      "A + D = B + C",
+      "A + C = 2B"
+    ],
+    "correctIndex": 0,
+    "explanation": "সমীকরণ দুটি যোগ করে পাই: A + B + C + D = 2C + 2A ⇒ B + D = (2C − C) + (2A − A) = A + C। অর্থাৎ A + C = B + D।",
+    "pdfPageRef": "পৃ. ১৭২ (বই পৃ. ৮৩) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q63",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 172,
+    "question": "Arrange the following in a logical order:\n1. Euphoria\n2. Happiness\n3. Ambivalence\n4. Ecstasy\n5. Pleasure",
+    "options": [
+      "1, 4, 2, 5, 3",
+      "2, 1, 3, 4, 5",
+      "3, 2, 5, 1, 4",
+      "4, 1, 3, 2, 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "আবেগের তীব্রতার ঊর্ধ্বক্রম অনুসারে: Ambivalence (৩: দ্বৈতাবস্থা) → Happiness (২: সুখ) → Pleasure (৫: প্রীতি/আনন্দ) → Euphoria (১: অত্যন্ত আনন্দদায়ক অবস্থা) → Ecstasy (৪: পরমানন্দ)। সঠিক ক্রম: 3, 2, 5, 1, 4।",
+    "pdfPageRef": "পৃ. ১৭২–১৭৩ (বই পৃ. ৮৩–৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q64",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "In a class of 60, where girls are twice that of boys, Kamal ranked seventeenth from the top. If there are 9 girls ahead of Kamal, how many boys are after him in rank?",
+    "options": [
+      "3",
+      "7",
+      "12",
+      "23"
+    ],
+    "correctIndex": 2,
+    "explanation": "মোট ৬০ জন শিক্ষার্থীর মধ্যে ছাত্রী ৪০ জন ও ছাত্র ২০ জন। ১৭তম কামালের আগে আছে ১৬ জন, যার মধ্যে ৯ জন ছাত্রী হলে ৭ জন ছাত্র আছে। কামাল সহ উপরে ছাত্র = ৭ + ১ = ৮ জন। অতএব কামালের পরে ছাত্র থাকবে = ২০ − ৮ = ১২ জন।",
+    "pdfPageRef": "পৃ. ১৭৩ (বই পৃ. ৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q65",
+    "subjectId": "math",
+    "chapter": "মানসিক দক্ষতা ও বিশ্লেষণমূলক যুক্তি",
+    "topic": "রক্তের সম্পর্ক ও যুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "A, B and C are sisters. D is the brother of E and E is the Daughter of B. How is A related to D?",
+    "options": [
+      "Sister",
+      "Cousin",
+      "Niece",
+      "Aunt"
+    ],
+    "correctIndex": 3,
+    "explanation": "E ও D ভাইবোন এবং তারা B-এর সন্তান। A যেহেতু B-এর বোন, তাই A হলো D-এর Aunt (খালা)।",
+    "pdfPageRef": "পৃ. ১৭৩ (বই পৃ. ৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q66",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "অবস্থান, সীমানা ও পাহাড়-দ্বীপ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "Which of the following is situated to the East of Bangladesh?",
+    "options": [
+      "Tripura",
+      "Sikim",
+      "Mongolia",
+      "Meghalaya"
+    ],
+    "correctIndex": 0,
+    "explanation": "ভারতের ত্রিপুরা (Tripura) রাজ্য বাংলাদেশের পূর্ব দিকে অবস্থিত। মেঘালয় বাংলাদেশের উত্তরে এবং সিকিম উত্তর-পশ্চিম দিকে অবস্থিত।",
+    "pdfPageRef": "পৃ. ১৭৩ (বই পৃ. ৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q67",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "সার্ক, আসিয়ান, ওআইসি ও আঞ্চলিক জোট",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "Which of the following organizations has head office located at Dhaka?",
+    "options": [
+      "UNICEF",
+      "CIRDAP",
+      "SAARC",
+      "BIMSTEC",
+      "B ও D উভয়ই (CIRDAP ও BIMSTEC)"
+    ],
+    "correctIndex": 4,
+    "explanation": "প্রশ্নব্যাংক অনুযায়ী অপশন B ও D উভয়ই সঠিক। ১৯৭৯ সালের ৬ জুলাই প্রতিষ্ঠিত CIRDAP-এর সদর দপ্তর ঢাকার চামেলী হাউসে অবস্থিত এবং ১৯৯৭ সালে গঠিত BIMSTEC-এর স্থায়ী সচিবালয় ২০১৪ সালের ১৩ সেপ্টেম্বর ঢাকায় প্রতিষ্ঠিত হয়।",
+    "pdfPageRef": "পৃ. ১৭৩ (বই পৃ. ৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q68",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "Which film is made on the partition of 1947?",
+    "options": [
+      "Juddhashishu",
+      "Abar Tora Manush Ha",
+      "Chitra Naidr Pare",
+      "Nadir Naam Madhumati"
+    ],
+    "correctIndex": 2,
+    "explanation": "১৯৪৭ সালের দেশভাগের পর একটি বাংলাদেশি পরিবারের বিড়ম্বনার ওপর ভিত্তি করে তানভীর মোকাম্মেল ‘চিত্রা নদীর পাড়ে’ (Chitra Nadir Pare) চলচ্চিত্রটি নির্মাণ করেন। ‘নদীর নাম মধুমতি’ ১৯৭১ সালের মুক্তিযুদ্ধভিত্তিক।",
+    "pdfPageRef": "পৃ. ১৭৩ (বই পৃ. ৮৪) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q69",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 173,
+    "question": "Who was the captain of the first test match of Bangladesh?",
+    "options": [
+      "Akram Khan",
+      "Naymur Rahman",
+      "Gazi Ashraf Hossain",
+      "Khaled Masud"
+    ],
+    "correctIndex": 1,
+    "explanation": "২০০০ সালে ভারতের বিপক্ষে বাংলাদেশের অভিষেক টেস্ট ম্যাচে দলের প্রথম অধিনায়ক ছিলেন নাইমুর রহমান দুর্জয়। আর ওয়ানডেতে প্রথম অধিনায়ক ছিলেন গাজী আশরাফ হোসেন লিপু (১৯৮৬)।",
+    "pdfPageRef": "পৃ. ১৭৩–১৭৪ (বই পৃ. ৮৪–৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q70",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "জনসংখ্যা, উপজাতি ও প্রত্নতত্ত্ব",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "Which one is the biggest religious and social festival of the Chakmas?",
+    "options": [
+      "Bijhu",
+      "Wangala",
+      "Sandrey",
+      "Sangrai"
+    ],
+    "correctIndex": 0,
+    "explanation": "বিঝু (Bijhu) চাকমাদের সবচেয়ে বড় ধর্মীয় ও বর্ষবরণ উৎসব। ওয়ানগালা (Wangala) গারোদের উৎসব, সান্দ্রে (Sandrey) রাখাইনদের এবং সাংগ্রাই (Sangrai) মারমাদের বর্ষবরণ উৎসব।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q71",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় বাজেট, মুদ্রা ও ব্যাংকিং",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "What is the name of the biggest NGO in the world?",
+    "options": [
+      "Grameen Bank",
+      "BRAC",
+      "Proshika",
+      "ASA"
+    ],
+    "correctIndex": 1,
+    "explanation": "১৯৭২ সালে প্রতিষ্ঠিত ব্র্যাক (BRAC) কর্মী ও কার্যক্রমের দিক থেকে বিশ্বের সবচেয়ে বড় এনজিও (NGO)।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q72",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "Which Bangladeshi player’s name has been included in the Guinness Book of Record?",
+    "options": [
+      "Salma Khatun",
+      "Rani Hamid",
+      "Sharmin Akhter",
+      "Zobaira Linu"
+    ],
+    "correctIndex": 3,
+    "explanation": "জোবাইরা রহমান লিনু ১৬টি জাতীয় চ্যাম্পিয়নশিপ জয় করে গিনেস বুক অব ওয়ার্ল্ড রেকর্ডসে স্থান পাওয়া বাংলাদেশি টেবিল টেনিস খেলোয়াড়।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q73",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "অবস্থান, সীমানা ও পাহাড়-দ্বীপ",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "What is the local name of Saint Martin Island?",
+    "options": [
+      "Narikel Monjira",
+      "Narikel Jin Jira",
+      "Nariker Batasha",
+      "Narikel Bagan"
+    ],
+    "correctIndex": 1,
+    "explanation": "সেন্ট মার্টিন দ্বীপের স্থানীয় নাম ‘নারিকেল জিঞ্জিরা’ (Narikel Jinjira)।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q74",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "জনসংখ্যা, উপজাতি ও প্রত্নতত্ত্ব",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "The only Floklore Museum of Bangladesh is located at",
+    "options": [
+      "Naogaon",
+      "Bajitpur",
+      "Sonargoan",
+      "Netrokona"
+    ],
+    "correctIndex": 2,
+    "explanation": "বাংলাদেশের একমাত্র লোকশিল্প জাদুঘর নারায়ণগঞ্জের সোনারগাঁয়ে (Sonargaon) অবস্থিত।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q75",
+    "subjectId": "bangladesh",
+    "chapter": "প্রাচীন বাংলা, ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+    "topic": "প্রাচীন ও মধ্যযুগের বাংলা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "Who made Hossaini Building (Imam Bari)?",
+    "options": [
+      "Mir Hamza",
+      "Mir Jafar",
+      "Mir Makbul",
+      "Mir Murad"
+    ],
+    "correctIndex": 3,
+    "explanation": "ঢাকার হোসাইনী দালান (ইমামবাড়া) মুঘল আমলে সপ্তদশ শতাব্দীতে মীর মুরাদ (Mir Murad) নির্মাণ করেন।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q76",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "ন্যাটো, কমনওয়েলথ ও অন্যান্য সংস্থা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "Which of the following country does not belong to G-8?",
+    "options": [
+      "Switzerland",
+      "France",
+      "Germany",
+      "Italy"
+    ],
+    "correctIndex": 0,
+    "explanation": "সুইজারল্যান্ড (Switzerland) G-8 ভুক্ত দেশ নয়। G-8-এর ৮টি দেশ হলো জাপান, ফ্রান্স, ইতালি, কানাডা, যুক্তরাষ্ট্র, যুক্তরাজ্য, জার্মানি ও রাশিয়া (পরে রাশিয়ার সদস্যপদ স্থগিত হয়ে G-7 হয়)।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q77",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "মহাদেশ, দেশ, রাজধানী ও মুদ্রা",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "Where is Birmingham Palace situated?",
+    "options": [
+      "London",
+      "Birmingham",
+      "Glasgow",
+      "Cardiff"
+    ],
+    "correctIndex": 0,
+    "explanation": "বার্মিংহাম প্রাসাদ (Birmingham Palace) যুক্তরাজ্যের লন্ডনে অবস্থিত; একে Palace of London-ও বলা হয়।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q78",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "What is the name of Israel’s intelligence agency?",
+    "options": [
+      "SISMI",
+      "Mossad",
+      "ASIS",
+      "CSIS"
+    ],
+    "correctIndex": 1,
+    "explanation": "ইসরাইলের সামরিক/বিদেশি গোয়েন্দা সংস্থার নাম মোসাদ (Mossad)। ইসরাইলের আরেকটি গোয়েন্দা সংস্থা হলো আমান।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q79",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 174,
+    "question": "The recent Nepal earthquake in April 2015 is also known as the",
+    "options": [
+      "Pokhra earthquake",
+      "Chitwan earthquake",
+      "Gorkha earthquake",
+      "NagarBhum earthquake"
+    ],
+    "correctIndex": 2,
+    "explanation": "নেপালে ২০১৫ সালের ২৫ এপ্রিল আঘাত হানা ভয়াবহ ভূমিকম্পটি গোর্খা ভূমিকম্প (Gorkha earthquake) নামে পরিচিত।",
+    "pdfPageRef": "পৃ. ১৭৪ (বই পৃ. ৮৫) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q80",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিখ্যাত ব্যক্তিত্ব, পুরস্কার ও নোবেল",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "When was “Missionaries of Charity” established by Mother Teressa?",
+    "options": [
+      "1950",
+      "1951",
+      "1953",
+      "1954"
+    ],
+    "correctIndex": 0,
+    "explanation": "মাদার তেরেসা ১৯৫০ সালে ভারতের কলকাতায় ‘মিশনারিজ অব চ্যারিটি’ (Missionaries of Charity) প্রতিষ্ঠা করেন।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q81",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "জাতিসংঘ ও এর অঙ্গসংগঠন",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "Which one is the last member state of the United Nations?",
+    "options": [
+      "East Timor",
+      "South Sudan",
+      "Sierra Leon",
+      "Andorra"
+    ],
+    "correctIndex": 1,
+    "explanation": "জাতিসংঘের সর্বশেষ (১৯৩তম) সদস্য রাষ্ট্র হলো দক্ষিণ সুদান (South Sudan), যা ১৪ জুলাই ২০১১ তারিখে সদস্যপদ লাভ করে।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q82",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিখ্যাত ব্যক্তিত্ব, পুরস্কার ও নোবেল",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "Who is the painter of the famous painting ‘The Persistence of Memory’?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michel Angelo",
+      "Edvard Munch",
+      "Salvador Dali"
+    ],
+    "correctIndex": 3,
+    "explanation": "১৯৩১ সালে সালভাদর দালি (Salvador Dali) ‘The Persistence of Memory’ বিখ্যাত পরাবাস্তববাদী তৈলচিত্রটি অঙ্কন করেন।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q83",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "topic": "আন্তর্জাতিক ক্রীড়া ও অলিম্পিক",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "Who became the first cricketer to score four successive one day international centuries during the World Cup 2015?",
+    "options": [
+      "Virat Kohli",
+      "Kumar Sangakkara",
+      "Martin Guptill",
+      "Hashim Amla"
+    ],
+    "correctIndex": 1,
+    "explanation": "শ্রীলঙ্কার ক্রিকেটার কুমার সাঙ্গাকারা ২০১৫ ক্রিকেট বিশ্বকাপে টানা চার ওয়ানডে ম্যাচে সেঞ্চুরি করার অনন্য রেকর্ড গড়েন।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q84",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিখ্যাত ব্যক্তিত্ব, পুরস্কার ও নোবেল",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "Who is known as ‘the father of Green Revolution’?",
+    "options": [
+      "Norman Borlaug",
+      "Hanry A Wallace",
+      "Rachel Carson",
+      "Joseph Watson"
+    ],
+    "correctIndex": 0,
+    "explanation": "নরম্যান বোরলাগ (Norman Borlaug) সবুজ বিপ্লবের জনক (Father of Green Revolution) হিসেবে পরিচিত।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q85",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "In which university does the physicist of Bangladesh Dr. M Zahid Hasan work?",
+    "options": [
+      "Princeton",
+      "Harvard",
+      "Chicago",
+      "Cornell"
+    ],
+    "correctIndex": 0,
+    "explanation": "বাংলাদেশি পদার্থবিজ্ঞানী ড. মো. জাহিদ হাসান যুক্তরাষ্ট্রের প্রিন্সটন বিশ্ববিদ্যালয়ের (Princeton University) অধ্যাপক; তিনি Weyl Fermion কণা আবিষ্কারের নেতৃত্ব দেন।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q86",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "কম্পিউটারের ইতিহাস ও প্রজন্ম",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "The basic operations performed by a computer are",
+    "options": [
+      "Arithmetic operation",
+      "Logical operation",
+      "Storage and relative",
+      "All of them"
+    ],
+    "correctIndex": 3,
+    "explanation": "কম্পিউটারের সিপিইউ (CPU) গাণিতিক (Arithmetic), যৌক্তিক (Logical) এবং সংরক্ষণ/তথ্য ব্যবস্থাপনাসহ (Storage) ওপরের সবগুলো মৌলিক কাজ সম্পাদন করে।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q87",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 175,
+    "question": "The two major types of computer chips are",
+    "options": [
+      "External memory chip",
+      "Primary memory chip",
+      "Microprocessor chip",
+      "Both B and C"
+    ],
+    "correctIndex": 3,
+    "explanation": "কম্পিউটারের প্রধান দুই ধরনের চিপ হলো Primary memory chip (যেমন RAM/ROM) এবং Microprocessor chip (CPU)। তাই Both B and C সঠিক।",
+    "pdfPageRef": "পৃ. ১৭৫ (বই পৃ. ৮৬) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q88",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "The brain of any computer system is",
+    "options": [
+      "ALU",
+      "Memory",
+      "CPU",
+      "Control unit"
+    ],
+    "correctIndex": 2,
+    "explanation": "CPU (Central Processing Unit)-কে যেকোনো কম্পিউটার সিস্টেমের মস্তিষ্ক (Brain) বলা হয়; Control unit, ALU ও মেমোরির সমন্বয়ে এটি সব নির্দেশনা নিয়ন্ত্রণ করে।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q89",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "Storage capacity of magnetic disk depends on",
+    "options": [
+      "tracks per inch of surface",
+      "bits per inch of tracks",
+      "disk pack in disk surface",
+      "All of them"
+    ],
+    "correctIndex": 3,
+    "explanation": "চৌম্বকীয় ডিস্কের ধারণক্ষমতা প্রতি ইঞ্চিতে ট্র্যাক সংখ্যা, ট্র্যাকের প্রতি ইঞ্চিতে বিট সংখ্যা এবং ডিস্ক সারফেসে ডিস্ক প্যাকের সংখ্যার ওপর (All of them) নির্ভর করে।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q90",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "The two kinds of main memory are:",
+    "options": [
+      "Primary and secondary",
+      "Random and sequential",
+      "ROM and RAM",
+      "All of them"
+    ],
+    "correctIndex": 2,
+    "explanation": "কম্পিউটারের প্রধান মেমোরি (Main/Primary memory) প্রধানত দুই প্রকার: RAM (Random Access Memory) এবং ROM (Read-Only Memory)।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q91",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "CD-ROM is a",
+    "options": [
+      "Semiconductor memory",
+      "Memory register",
+      "Magnetic memory",
+      "None of these"
+    ],
+    "correctIndex": 3,
+    "explanation": "CD-ROM (Compact Disc Read-Only Memory) হলো এক ধরনের অপটিক্যাল ডিস্ক (Optical storage)। অপশনে অপটিক্যাল মেমোরি না থাকায় উত্তর None of these।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q92",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "কম্পিউটারের ইতিহাস ও প্রজন্ম",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "Which of the following IC was used in third generation of computers?",
+    "options": [
+      "SSI",
+      "MSI",
+      "LSI",
+      "Both A and B"
+    ],
+    "correctIndex": 3,
+    "explanation": "তৃতীয় প্রজন্মের কম্পিউটারে SSI (Small Scale Integration) এবং MSI (Medium Scale Integration) উভয় ধরনের IC ব্যবহৃত হতো। (১ম: ভ্যাকুয়াম টিউব, ২য়: ট্রানজিস্টর, ৪র্থ: LSI/VLSI।)",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q93",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "The output quality of a printer is measured by",
+    "options": [
+      "Dot per sq. inch",
+      "Dot per inch",
+      "Dots printed per unit time",
+      "All of them"
+    ],
+    "correctIndex": 1,
+    "explanation": "প্রিন্টারের আউটপুট বা প্রিন্টের মান পরিমাপ করা হয় DPI (Dots Per Inch) দিয়ে।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q94",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "Which of the following storage devices can store maximum amount of data?",
+    "options": [
+      "Floppy Disk",
+      "Hard Disk",
+      "Compact Disk",
+      "Magneto Optic Disk"
+    ],
+    "correctIndex": 1,
+    "explanation": "প্রদত্ত ডিভাইসগুলোর মধ্যে Hard Disk সবচেয়ে বেশি তথ্য ধারণ করতে পারে (যেখানে Floppy 1.44 MB, CD 700 MB, DVD 4.7–8.5 GB, কিন্তু Hard Disk টেরাবাইট পর্যন্ত)।",
+    "pdfPageRef": "পৃ. ১৭৬ (বই পৃ. ৮৭) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q95",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 176,
+    "question": "Which of the following is not an input device?",
+    "options": [
+      "OCR",
+      "COM (Computer Output to Microfilm)",
+      "Voice recognition device",
+      "Optical scanners"
+    ],
+    "correctIndex": 1,
+    "explanation": "COM (Computer Output to Microfilm) একটি আউটপুট ডিভাইস; OCR, Voice recognition device ও Optical scanners হলো ইনপুট ডিভাইস।",
+    "pdfPageRef": "পৃ. ১৭৬–১৭৭ (বই পৃ. ৮৭–৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q96",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "সাইবার নিরাপত্তা, ভাইরাস ও ডেটাবেস",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 177,
+    "question": "Properly arranged data is called",
+    "options": [
+      "Field",
+      "Words",
+      "Information",
+      "File"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্রক্রিয়াজাত ও অর্থবহভাবে সুসজ্জিত ডেটাকে Information (তথ্য) বলা হয়।",
+    "pdfPageRef": "পৃ. ১৭৭ (বই পৃ. ৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q97",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 177,
+    "question": "What is required when more than one person uses a central computer at the same time?",
+    "options": [
+      "Light pen",
+      "Mouse",
+      "Digitizer",
+      "Terminal"
+    ],
+    "correctIndex": 3,
+    "explanation": "একই সময়ে একাধিক ব্যবহারকারী একটি কেন্দ্রীয় কম্পিউটার (Mainframe/Central computer) ব্যবহার করতে চাইলে Terminal (টার্মিনাল) প্রয়োজন হয়।",
+    "pdfPageRef": "পৃ. ১৭৭ (বই পৃ. ৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q98",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 177,
+    "question": "Which of the following produces the best quality graphics reproduction?",
+    "options": [
+      "Laser printer",
+      "Inkjet printer",
+      "Plotter",
+      "Dot matrix printer"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্লটার (Plotter) ভেক্টর গ্রাফিক্স ও বড় নকশা বা মানচিত্র উচ্চমানের নিখুঁত রেখায় প্রিন্ট করতে পারে, তাই এটি সেরা মানের গ্রাফিক্স পুনরুৎপাদন করে।",
+    "pdfPageRef": "পৃ. ১৭৭ (বই পৃ. ৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q99",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "কম্পিউটারের ইতিহাস ও প্রজন্ম",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 177,
+    "question": "Which of the following is not processing?",
+    "options": [
+      "arranging",
+      "manipulating",
+      "calculating",
+      "gathering"
+    ],
+    "correctIndex": 3,
+    "explanation": "তথ্য সংগ্রহ করা (gathering) হলো ইনপুট পর্যায়ের কাজ, এটি ডেটা প্রসেসিং নয়; আর arranging, manipulating ও calculating হলো প্রসেসিংয়ের কাজ।",
+    "pdfPageRef": "পৃ. ১৭৭ (বই পৃ. ৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  },
+  {
+    "id": "bb-ad-2016-q100",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "প্রোগ্রামিং ভাষা ও সংখ্যা পদ্ধতি",
+    "examSet": "বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০১৬",
+    "examDate": "২২.০৪.২০১৬",
+    "pdfPage": 177,
+    "question": "Instructions and memory address are represented by",
+    "options": [
+      "Character code",
+      "Binary codes",
+      "Binary word",
+      "Parity bit"
+    ],
+    "correctIndex": 1,
+    "explanation": "কম্পিউটারের নির্দেশনা (Instructions) এবং মেমোরি ঠিকানা (Memory address) বাইনারি কোড (Binary codes — 0 ও 1-এর বিন্যাস) দ্বারা উপস্থাপিত হয়।",
+    "pdfPageRef": "পৃ. ১৭৭ (বই পৃ. ৮৮) · বাংলাদেশ ব্যাংক AD (২২.০৪.২০১৬)"
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "fo-2021-01",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'বারীশ' শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+    "options": [
+      "বারী + ঈশ",
+      "বারি + ঈশ",
+      "বারী + ইশ",
+      "বারি + ইশ"
+    ],
+    "correctIndex": 1,
+    "explanation": "স্বরসন্ধির নিয়মানুসারে ই-কার কিংবা ঈ-কারের পর ই-কার কিংবা ঈ-কার থাকলে উভয়ে মিলে দীর্ঘ ঈ-কার হয়। যেমন: বারি + ঈশ = বারীশ।",
+    "topic": "স্বরসন্ধি ও ব্যঞ্জনসন্ধি",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-02",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "কোনটিকে সম্বন্ধপদের নিজস্ব বিভক্তি বলা যায়?",
+    "options": [
+      "র",
+      "দ্বারা",
+      "এ",
+      "য়"
+    ],
+    "correctIndex": 0,
+    "explanation": "সম্বন্ধপদে ‘র’ বা ‘এর’ বিভক্তি যুক্ত হয়। তাই ‘র’ হলো সম্বন্ধপদের নিজস্ব বিভক্তি (যেমন: রহিমের, আমার)।",
+    "topic": "কারক ও বিভক্তি",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-03",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "ফুলদল দিয়া কাটিলা কি বিধি শাল্মলী তরুবরে?- এখানে কর্মকারক কোনটি?",
+    "options": [
+      "ফুলদল",
+      "বিধি",
+      "কাটিলা",
+      "তরুবরে"
+    ],
+    "correctIndex": 3,
+    "explanation": "কাকে কাটিলা? উত্তর: শাল্মলী তরুবরে। ক্রিয়াকে ‘কী’ বা ‘কাকে’ দিয়ে প্রশ্ন করলে যে উত্তর পাওয়া যায় তাই কর্মকারক। এখানে ‘তরুবরে’ কর্মকারকে সপ্তমী বিভক্তি।",
+    "topic": "কারক ও বিভক্তি",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-04",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "বাংলায় বিভক্তি হিসেবে ব্যবহৃত হয় এমন ব্যাকরণিক উপাদান কোনটি?",
+    "options": [
+      "বচনচিহ্ন",
+      "উপসর্গ",
+      "অনুসর্গ",
+      "নির্দেশক"
+    ],
+    "correctIndex": 2,
+    "explanation": "অনুসর্গ (যেমন: দ্বারা, দিয়া, কর্তৃক, হতে, থেকে, চেয়ে) বাংলা ভাষায় বিভক্তির মতো ব্যবহৃত হয়ে কারক নির্ণয়ে সাহায্য করে।",
+    "topic": "কারক ও বিভক্তি",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-05",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'The heel of Achilles' কথাটার অর্থ কী?",
+    "options": [
+      "একিলিসের গোড়ালি",
+      "দুর্বল জায়গা",
+      "সবল অংশ",
+      "একিলিসের বীরত্ব"
+    ],
+    "correctIndex": 1,
+    "explanation": "গ্রিক পুরাণের বীর একিলিসের গোড়ালিই ছিল তাঁর একমাত্র দুর্বল স্থান। তাই ‘Achilles’ heel’ বাগধারাটির অর্থ হলো ‘দুর্বল জায়গা’ (vulnerable point)।",
+    "topic": "বাগধারা ও প্রবাদ-প্রবচন",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-06",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "As you make your bed so you must lie on it. ইংরেজি এ প্রবচনটির বাংলা অর্থ কী হবে?",
+    "options": [
+      "তোমাকে একাকী ঘুমাতে হবে।",
+      "তোমার নিজের জীবন নিজেকেই গড়তে হবে।",
+      "তোমাকে তোমার কর্মফল মানতেই হবে।",
+      "ধর্মের কল বাতাসে নড়ে।"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্রবাদটির আক্ষরিক ভাব হলো ‘যেমন কর্ম তেমন ফল’ অর্থাৎ নিজের কাজের পরিণাম বা কর্মফল নিজেকেই ভোগ করতে হবে।",
+    "topic": "বাগধারা ও প্রবাদ-প্রবচন",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-07",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'প্রাচীন' এর বিপরীত শব্দ কী?",
+    "options": [
+      "প্রবীণ",
+      "নবীন",
+      "অর্বাচীন",
+      "নতুন"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘প্রাচীন’ শব্দের যথার্থ বিপরীত শব্দ হলো ‘অর্বাচীন’। অন্যদিকে ‘প্রবীণ’-এর বিপরীত শব্দ ‘নবীন’ এবং ‘পুরাতন’-এর বিপরীত ‘নতুন’।",
+    "topic": "বিপরীতার্থক শব্দ",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-08",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'বর্গি' শব্দটি বাংলায় কোন ভাষা থেকে এসেছে?",
+    "options": [
+      "সিংহলি",
+      "বর্মি",
+      "গুজরাটি",
+      "মারাঠি"
+    ],
+    "correctIndex": 3,
+    "explanation": "‘বর্গি’ শব্দটি মারাঠি ভাষা থেকে বাংলায় এসেছে। মারাঠি অশ্বারোহী দস্যুদের বর্গি বলা হতো।",
+    "topic": "শব্দভান্ডার ও দেশি-বিদেশি শব্দ",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-09",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'রাজমিস্ত্রী' শব্দের ব্যাসবাক্য-",
+    "options": [
+      "রাজার মিস্ত্রী",
+      "রাজ যে মিস্ত্রী",
+      "মিস্ত্রীর রাজা",
+      "মিস্ত্রী যার রাজা"
+    ],
+    "correctIndex": 2,
+    "explanation": "তৎপুরুষ সমাসে পূর্বপদ ও পরপদের স্থান পরিবর্তন ঘটে এমন কিছু ব্যতিক্রমী উদাহরণ রয়েছে (রাজপথ = পথের রাজা, রাজহাঁস = হাঁসের রাজা)। তেমনি রাজমিস্ত্রী = মিস্ত্রীর রাজা।",
+    "topic": "দ্বন্দ্ব, কর্মধারয় ও তৎপুরুষ সমাস",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-10",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "বিভক্তি লোপ পায় কোন সমাসে?",
+    "options": [
+      "অলুক সমাসে",
+      "বহুব্রীহি সমাসে",
+      "কর্মধারয় সমাসে",
+      "তৎপুরুষ সমাসে"
+    ],
+    "correctIndex": 3,
+    "explanation": "পূর্বপদের বিভক্তি লোপ পেয়ে যে সমাস হয় এবং পরপদের অর্থ প্রধান থাকে তাকে তৎপুরুষ সমাস বলে। অলুক সমাসে বিভক্তি লোপ পায় না।",
+    "topic": "দ্বন্দ্ব, কর্মধারয় ও তৎপুরুষ সমাস",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-11",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "'আটঘাট বাঁধা' বাগধারায় অর্থ-",
+    "options": [
+      "ঘাটে নামা",
+      "কাজে নামা",
+      "সর্বনাশ করা",
+      "প্রস্তুতি নেওয়া"
+    ],
+    "correctIndex": 3,
+    "explanation": "‘আটঘাট বাঁধা’ বাগধারাটির অর্থ হলো কোনো কাজের জন্য সম্পূর্ণভাবে প্রস্তুতি নেওয়া বা সাবধানতা অবলম্বন করা।",
+    "topic": "বাগধারা ও প্রবাদ-প্রবচন",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-12",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "শুদ্ধ বানানগুচ্ছ-",
+    "options": [
+      "পরিস্কার, পুরস্কার",
+      "বিকৃত, বিক্রীত",
+      "স্বিকার, শীকার",
+      "ধরণ, ধারণা"
+    ],
+    "correctIndex": 1,
+    "explanation": "‘বিকৃত’ (বিকারপ্রাপ্ত) এবং ‘বিক্রীত’ (বিক্রি করা হয়েছে এমন) উভয় বানানই শুদ্ধ। অন্যগুলোতে পরিস্কার (শুদ্ধ: পরিষ্কার), স্বিকার/শীকার (স্বীকার/শিকার), ধরণ (ধরন) ভুল রয়েছে।",
+    "topic": "শুদ্ধ বানান ও প্রমিত রূপ",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-13",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "ভুল বানান কোনটি?",
+    "options": [
+      "সায়ত্ত্বশাসন",
+      "সর্বস্বান্ত",
+      "মুমূর্ষু",
+      "শুশ্রূষা"
+    ],
+    "correctIndex": 0,
+    "explanation": "শুদ্ধ বানান হলো ‘স্বায়ত্তশাসন’ (স্ব + আয়ত্ত + শাসন)। এখানে ব-ফলা ও ত-এ ত যুক্ত হয়; ‘সায়ত্ত্বশাসন’ বানানটি ভুল।",
+    "topic": "শুদ্ধ বানান ও প্রমিত রূপ",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-14",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "বাক্য সংকোচন করুন: বুকে ভর দিয়ে চলে যে-",
+    "options": [
+      "ভুজগ",
+      "তুরগ",
+      "বিহগ",
+      "উরগ"
+    ],
+    "correctIndex": 3,
+    "explanation": "উর (বুক) + গ (গমন করে যে) = উরগ (সাপ)। ভুজগ মানে সাপ হলেও ‘বুকে ভর দিয়ে চলে যে’ এর আভিধানিক এক কথায় প্রকাশ হলো উরগ।",
+    "topic": "বাক্য সংকোচন (এককথায় প্রকাশ)",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-15",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "কোন শব্দে দ্বিস্বরধ্বনি রয়েছে?",
+    "options": [
+      "লাউ",
+      "দিন",
+      "বলি",
+      "ইতি"
+    ],
+    "correctIndex": 0,
+    "explanation": "পাশাপাশি দুটি স্বরধ্বনি একসাথে উচ্চারিত হয়ে একটি অখণ্ড ধ্বনি তৈরি করলে তাকে দ্বিস্বরধ্বনি বা যৌগিক স্বর বলে। ‘লাউ’ = ল্ + আ + উ (এখানে ‘আউ’ দ্বিস্বরধ্বনি)।",
+    "topic": "ধ্বনি ও বর্ণমালা",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-16",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "সে এখন যাবে না।- এই বাক্যে 'না' কোন পদ?",
+    "options": [
+      "বিশেষণ",
+      "অব্যয়",
+      "ক্রিয়াবিশেষণ",
+      "অনুসর্গ"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘না’ শব্দটি ক্রিয়াকে বিশেষিত করছে (যাওয়া ক্রিয়ার নঞর্থক ভাব প্রকাশ করছে), তাই আধুনিক বাংলা ব্যাকরণ অনুযায়ী এটি ক্রিয়াবিশেষণ পদ।",
+    "topic": "কারক ও বিভক্তি",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-17",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 1 (ফিল্ড অফিসার)",
+    "question": "ধ্বন্যাত্মক দ্বিত্বের উদাহরণ-",
+    "options": [
+      "চুপচাপ",
+      "পট পট",
+      "উড়ু উড়ু",
+      "ঠেকাঠেকি"
+    ],
+    "correctIndex": 1,
+    "explanation": "কোনো কিছুর স্বাভাবিক ধ্বনির অনুকরণে যে দ্বিরুক্ত শব্দ গঠিত হয় তাকে ধ্বন্যাত্মক দ্বিত্ব বলে। যেমন: পট পট, ঝম ঝম, কড় কড়।",
+    "topic": "ধ্বনি ও বর্ণমালা",
+    "pdfPage": 1,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-18",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "মুক্তিযুদ্ধভিত্তিক প্রথম উপন্যাস 'রাইফেল রোটি আওরাত' কার লেখা?",
+    "options": [
+      "শওকত ওসমান",
+      "সৈয়দ ওয়ালীউল্লাহ",
+      "আখতারুজ্জামান ইলিয়াস",
+      "আনোয়ার পাশা"
+    ],
+    "correctIndex": 3,
+    "explanation": "মুক্তিযুদ্ধ চলাকালে ১৯৭১ সালে শহীদ বুদ্ধিজীবী আনোয়ার পাশা রচিত ‘রাইফেল রোটি আওরাত’ হলো বাংলাদেশের মুক্তিযুদ্ধভিত্তিক প্রথম উপন্যাস।",
+    "topic": "মুক্তিযুদ্ধ ও আধুনিক উপন্যাস-নাটক",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-19",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "অসহায়ের পাশে দাঁড়াও।- এটিকে যৌগিক বাক্যে রূপান্তর করলে কী হবে?",
+    "options": [
+      "যারা অসহায়, তাদের পাশে দাঁড়াও।",
+      "কিছু লোক আছে অসহায়; তাদের পাশে দাঁড়াও।",
+      "পাশে দাঁড়াতে হবে, যারা কিনা অসহায়।",
+      "অসহায়ের পাশে দাঁড়াবে এবং সাহায্য করবে।"
+    ],
+    "correctIndex": 1,
+    "explanation": "দুটি স্বাধীন বাক্যাংশ সেমিকোলন বা যোজক অব্যয় দ্বারা যুক্ত হলে যৌগিক বাক্য হয়। ‘কিছু লোক আছে অসহায়; তাদের পাশে দাঁড়াও’ সঠিক যৌগিক বাক্য।",
+    "topic": "বাক্য ও বাচ্য পরিবর্তন",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-20",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "বাক্যের প্রধান তিনটি অংশ-",
+    "options": [
+      "সমাস, উপসর্গ, প্রত্যয়",
+      "ধ্বনি, শব্দ, বাক্য",
+      "বিশেষ্য, সর্বনাম, বিশেষণ",
+      "কর্তা, কর্ম, ক্রিয়া"
+    ],
+    "correctIndex": 3,
+    "explanation": "একটি সার্থক বাক্যের গঠনগত প্রধান তিনটি অংশ হলো কর্তা (Subject), কর্ম (Object) এবং ক্রিয়া (Verb)।",
+    "topic": "কারক ও বিভক্তি",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-21",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "As soon as he saw me, he ..... away.",
+    "options": [
+      "has fled",
+      "fled",
+      "fleed",
+      "had fled"
+    ],
+    "correctIndex": 1,
+    "explanation": "‘As soon as’ যুক্ত বাক্যে দুটি কাজ অতীতে প্রায় একই সাথে ঘটলে দুটি clause-ই Past Indefinite Tense হয়। Flee-এর past form হলো fled।",
+    "topic": "Right Form of Verbs & Conditionals",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-22",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "While (walk) in the morning, I saw them playing.",
+    "options": [
+      "walk",
+      "walked",
+      "walking",
+      "walks"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘While’-এর পর সরাসরি subject না থাকলে verb-এর সাথে ing (Present Participle) যুক্ত হয়। তাই ‘While walking’ হবে।",
+    "topic": "Right Form of Verbs & Conditionals",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-23",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Don't mention anything unless you (ask) for.",
+    "options": [
+      "ask",
+      "were asked",
+      "are asked",
+      "will ask"
+    ],
+    "correctIndex": 2,
+    "explanation": "বাক্যটি Present Imperative ও Passive sense প্রকাশ করছে (যতক্ষণ না তোমাকে জিজ্ঞাসা করা হয়)। তাই ‘unless you are asked’ সঠিক।",
+    "topic": "Right Form of Verbs & Conditionals",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-24",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Find out the correct form-",
+    "options": [
+      "I got the work done by him.",
+      "I got the work doing by him.",
+      "I got the work been done by him.",
+      "I got the work was doing by him."
+    ],
+    "correctIndex": 0,
+    "explanation": "Causative verb ‘get’-এর পর object (the work) বস্তুবাচক হলে পরবর্তী verb-টি Past Participle (V3) হয়: get + object + V3। তাই ‘done’ সঠিক।",
+    "topic": "Sentence Correction & Usage",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-25",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Find out the correct form-",
+    "options": [
+      "I, you and Shuma are guilty.",
+      "Shuma, you and I are guilty.",
+      "Shuma, I and you are guilty.",
+      "I, you and shuma is guilty."
+    ],
+    "correctIndex": 0,
+    "explanation": "দোষ স্বীকার বা অপরাধ (guilty) বোঝালে Pronoun বসানোর ক্রম হলো 123 (1st person, 2nd person, 3rd person)। তাই ‘I, you and Shuma are guilty.’ সঠিক। (সাধারণ ক্ষেত্রে 231 বসে)।",
+    "topic": "Sentence Correction & Usage",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-26",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Find out the correct form-",
+    "options": [
+      "It is you who is responsible for this.",
+      "It is you who are responsible for this.",
+      "It is you who are respond for this.",
+      "It is you who respons for this."
+    ],
+    "correctIndex": 1,
+    "explanation": "Relative pronoun (who)-এর পরবর্তী verb তার antecedent (you) অনুযায়ী বসে। You-এর সাথে plural verb ‘are’ বসে।",
+    "topic": "Sentence Correction & Usage",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-27",
+    "subjectId": "english",
+    "chapter": "Preposition & Articles",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": ".... man standing in front of you is a doctor.",
+    "options": [
+      "A",
+      "The",
+      "An",
+      "No article"
+    ],
+    "correctIndex": 1,
+    "explanation": "কোনো ব্যক্তি বা বস্তুকে নির্দিষ্ট করে বোঝানো হলে (standing in front of you) তার পূর্বে Definite article ‘The’ বসে।",
+    "topic": "Articles (A, An, The & Zero)",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-28",
+    "subjectId": "english",
+    "chapter": "Preposition & Articles",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Rupa is ..... taller of the two sisters.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "No article"
+    ],
+    "correctIndex": 0,
+    "explanation": "দুইয়ের মধ্যে তুলনা বোঝাতে Comparative degree-এর পর ‘of the two’ থাকলে Comparative degree-এর পূর্বে ‘the’ বসে।",
+    "topic": "Articles (A, An, The & Zero)",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-29",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "After a while they have arrived their destination. The underlined word (After) is a/an-",
+    "options": [
+      "preposition",
+      "adverb",
+      "noun",
+      "conjunction"
+    ],
+    "correctIndex": 0,
+    "explanation": "এখানে ‘After’ শব্দটি noun phrase ‘a while’-এর পূর্বে বসে বাক্যের অন্যান্য অংশের সাথে সম্পর্ক স্থাপন করেছে, তাই এটি Preposition।",
+    "topic": "Adjective & Adverb",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-30",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "The synonym of the word 'Instantaneous' is-",
+    "options": [
+      "gradual",
+      "quick",
+      "obedient",
+      "deceive"
+    ],
+    "correctIndex": 1,
+    "explanation": "Instantaneous অর্থ তাৎক্ষণিক বা দ্রুত সংঘটিত। এর সঠিক সমার্থক শব্দ হলো quick (দ্রুত)।",
+    "topic": "Synonyms",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-31",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Which is the correct spelling of the following?",
+    "options": [
+      "greatfulness",
+      "gratefullness",
+      "gratefulness",
+      "greatfullness"
+    ],
+    "correctIndex": 2,
+    "explanation": "‘Grateful’ শব্দের সাথে ness যুক্ত হলে একটি l থাকে এবং e-টি বজায় থাকে: grateful + ness = gratefulness।",
+    "topic": "Spelling Correction",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-32",
+    "subjectId": "english",
+    "chapter": "Preposition & Articles",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "Fill in the blank: 'The poet had acquaintance ...... the renowned writers of his time'.",
+    "options": [
+      "to",
+      "from",
+      "by",
+      "with"
+    ],
+    "correctIndex": 3,
+    "explanation": "‘Acquaintance with’ একটি Appropriate Preposition, যার অর্থ কারও সাথে পরিচিতি থাকা।",
+    "topic": "Appropriate Preposition",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-33",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "A synonym of 'Prolific' is?",
+    "options": [
+      "Terrific",
+      "Productive",
+      "Sophistic",
+      "Proactive"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prolific অর্থ প্রচুর ফলপ্রসূ বা সৃষ্টিশীল। তাই এর সঠিক synonym হলো Productive।",
+    "topic": "Synonyms",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-34",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 2 (ফিল্ড অফিসার)",
+    "question": "'Doing something at the drop of a hat'- What does the idiom mean?",
+    "options": [
+      "Doing something slowly.",
+      "Doing something instantaneously",
+      "Doing something irrationally.",
+      "Doing something later"
+    ],
+    "correctIndex": 1,
+    "explanation": "‘At the drop of a hat’ idiom-টির অর্থ কোনো দ্বিধা বা বিলম্ব ছাড়াই তৎক্ষণাৎ কিছু করা (immediately / instantaneously)।",
+    "topic": "Idioms, Phrases & Phrasal Verbs",
+    "pdfPage": 2,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-35",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "Which of the following is the passive voice form of 'Smartphones are very cheap today'?",
+    "options": [
+      "Smartphones are being very cheap today.",
+      "Smartphones can be very cheap today.",
+      "Smartphones are available at a cheap rate today.",
+      "Smartphones are considered to be very cheap today."
+    ],
+    "correctIndex": 3,
+    "explanation": "Linking verb যুক্ত quasi-passive বা গুণবাচক বাক্যকে ভাবগত Passive করতে ‘are considered to be ...’ ব্যবহৃত হয়।",
+    "topic": "Voice Change (Active/Passive)",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-36",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "He tried his best but ........ failed once again.",
+    "options": [
+      "as ill luck would have it",
+      "at the bottom of",
+      "at a stone's throw",
+      "at the disposal of"
+    ],
+    "correctIndex": 0,
+    "explanation": "‘As ill luck would have it’ অর্থ দুর্ভাগ্যবশত (unfortunately)। অর্থের সামঞ্জস্য অনুযায়ী এখানে ক বা গ-এর মধ্যে ‘as ill luck would have it’ ব্যাকরণগতভাবে যথাযথ; তবে সরকারি উত্তরে ‘ক/গ’ নিয়ে সতর্কতায় প্রকৃত অর্থ দুর্ভাগ্যবশত (ক) হলেও প্রশ্নপত্রে প্রদত্ত উত্তর অনুযায়ী ‘at a stone’s throw’ মুদ্রিত হয়েছিল। সঠিক অর্থ অনুধাবন জরুরি।",
+    "topic": "Idioms, Phrases & Phrasal Verbs",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-37",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "The antonym of the word 'Sanctification' is-",
+    "options": [
+      "Desecration",
+      "Declaration",
+      "Sanction",
+      "Degradation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sanctification অর্থ পবিত্রকরণ। এর বিপরীত শব্দ হলো Desecration (অপবিত্রকরণ বা পবিত্রতা নষ্ট করা)।",
+    "topic": "Antonyms",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-38",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "As soon as he saw me, he ran away. The correct negative form is-",
+    "options": [
+      "No sooner had he seen me he ran away.",
+      "No sooner had he seen me than he ran away.",
+      "No sooner he saw me than he ran away.",
+      "He did not see me and he ran away."
+    ],
+    "correctIndex": 1,
+    "explanation": "‘As soon as’ যুক্ত Affirmative বাক্যকে Negative করতে হলে ‘No sooner had + Sub + V3 + ... + than + Past Indefinite’ গঠন ব্যবহৃত হয়।",
+    "topic": "Sentence Correction & Usage",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-39",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "A fire (break) out in the slums last night.",
+    "options": [
+      "broke",
+      "broken",
+      "has broken",
+      "was broken"
+    ],
+    "correctIndex": 0,
+    "explanation": "বাক্যে ‘last night’ (অতীত নির্দেশক সময়) থাকায় Past Indefinite Tense হবে। Break-এর past form হলো broke।",
+    "topic": "Tense & Sequence of Tense",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-40",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "Find out the correct form-",
+    "options": [
+      "Father prayed that I might pass the exam.",
+      "Father prayed for me that I may pass in the exam.",
+      "Father said that I might pass the exam.",
+      "Father prayed for me that I may passed the exam."
+    ],
+    "correctIndex": 0,
+    "explanation": "Optative sentence-এর Indirect narration-এ reporting verb ‘prayed’ হলে এবং past tense থাকলে পরবর্তী clause-এ ‘might’ ব্যবহৃত হয়। আর ‘pass the exam’ বসে (‘pass in’ নয়)।",
+    "topic": "Narration (Direct/Indirect)",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-41",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "তিন সদস্যের একটি বিতর্ক দলের সদস্যদের গড় বয়স ২৪ বছর। যদি কোনো সদস্যের বয়সই ২১ বছরের নিচে না হয়, তবে তাদের কোনো একজনের সর্বোচ্চ বয়স কত?",
+    "options": [
+      "২৮ বছর",
+      "৩০ বছর",
+      "২৬ বছর",
+      "৩২ বছর"
+    ],
+    "correctIndex": 1,
+    "explanation": "৩ জনের মোট বয়স = ৩ × ২৪ = ৭২ বছর। একজনের বয়স সর্বোচ্চ হতে হলে বাকি দুজনের বয়স সর্বনিম্ন (২১ বছর করে) হতে হবে। অতএব, সর্বোচ্চ বয়স = ৭২ − (২১ + ২১) = ৩০ বছর।",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-42",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "9^x + 9^x + 9^x = কত?",
+    "options": [
+      "27^x",
+      "3^(2x+1)",
+      "9^(3x)",
+      "3x^3"
+    ],
+    "correctIndex": 1,
+    "explanation": "9^x + 9^x + 9^x = 3 × 9^x = 3^1 × (3^2)^x = 3^1 × 3^(2x) = 3^(2x+1)।",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-43",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "৪০ মিটার দীর্ঘ একটি রশিকে ৩ : ৭ : ১০ অনুপাতে ভাগ করলে দীর্ঘতম অংশটির দৈর্ঘ্য কত মিটার হবে?",
+    "options": [
+      "১৪ মিটার",
+      "২৪ মিটার",
+      "২০ মিটার",
+      "২২ মিটার"
+    ],
+    "correctIndex": 2,
+    "explanation": "অনুপাতগুলোর যোগফল = ৩ + ৭ + ১০ = ২০। দীর্ঘতম অংশ (১০ ভাগ) = ৪০ × (১০/২০) = ২০ মিটার।",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-44",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "দুটি গোলকের আয়তনের অনুপাত ৮ : ২৭। তাদের ক্ষেত্রফলের অনুপাত কত?",
+    "options": [
+      "৩ : ৭",
+      "৭ : ৮",
+      "৪ : ৯",
+      "৫ : ৬"
+    ],
+    "correctIndex": 2,
+    "explanation": "আয়তনের অনুপাত r1³ : r2³ = ৮ : ২৭ ⇒ ব্যাসার্ধের অনুপাত r1 : r2 = ২ : ৩। সুতরাং ক্ষেত্রফলের অনুপাত = r1² : r2² = ২² : ৩² = ৪ : ৯।",
+    "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-45",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "x² − y² + 2y − 1 এর একটি উৎপাদক x + y − 1 হলে, অপর উৎপাদক কত?",
+    "options": [
+      "x + y + 1",
+      "x − y + 1",
+      "x − y − 1",
+      "x − y"
+    ],
+    "correctIndex": 1,
+    "explanation": "x² − (y² − 2y + 1) = x² − (y − 1)² = (x + y − 1)(x − y + 1)। তাই অপর উৎপাদক হলো x − y + 1।",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-46",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "বার্ষিক ১২% মুনাফায় ১০০০০ টাকার ৪ বছরের মুনাফা কত?",
+    "options": [
+      "৪৮০০",
+      "৪৫০০",
+      "৪০০০",
+      "১৫০০"
+    ],
+    "correctIndex": 0,
+    "explanation": "সরল মুনাফা I = Pnr = ১০০০০ × ৪ × (১২/১০০) = ৪৮০০ টাকা।",
+    "topic": "সরল ও চক্রবৃদ্ধি মুনাফা",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-47",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "ক্রয়মূল্য : বিক্রয়মূল্য = ৫ : ৬, লাভ কত?",
+    "options": [
+      "৩০%",
+      "২৫%",
+      "২০%",
+      "১৫%"
+    ],
+    "correctIndex": 2,
+    "explanation": "ক্রয়মূল্য ৫ টাকা হলে বিক্রয়মূল্য ৬ টাকা। লাভ = ১ টাকা। শতকরা লাভ = (১/৫) × ১০০% = ২০%।",
+    "topic": "লাভ ও ক্ষতি",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-48",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "ক্রয়মূল্য C টাকা এবং বিক্রয়মূল্য P টাকা হলে মুনাফা নিচের কোনটি?",
+    "options": [
+      "C − P",
+      "P − C",
+      "C × P",
+      "P / C"
+    ],
+    "correctIndex": 1,
+    "explanation": "মুনাফা (লাভ) = বিক্রয়মূল্য − ক্রয়মূল্য = P − C।",
+    "topic": "লাভ ও ক্ষতি",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-49",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 3 (ফিল্ড অফিসার)",
+    "question": "sin 60° = √3 / 2 হলে, cos 30° = কত?",
+    "options": [
+      "1 / √2",
+      "2 / √2",
+      "1",
+      "√3 / 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "cos 30° = sin(90° − 30°) = sin 60° = √3 / 2।",
+    "topic": "ত্রিকোণমিতি ও স্থানাঙ্ক",
+    "pdfPage": 3,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-50",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "১ হতে ২০ পর্যন্ত বিজোড় সংখ্যাগুলোর গড় কত?",
+    "options": [
+      "৮",
+      "১০",
+      "১২",
+      "৭"
+    ],
+    "correctIndex": 1,
+    "explanation": "১ থেকে ২০ পর্যন্ত বিজোড় সংখ্যাগুলো হলো ১, ৩, ৫, ..., ১৯ (মোট ১০টি)। সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ) / ২ = (১ + ১৯) / ২ = ১০।",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-51",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "১৫ জন লোকের গড় বয়স ২৯ বছর। তাদের মধ্যে আবার দুজনের গড় বয়স ৫৫ বছর। তাহলে বাকি ১৩ জনের গড় বয়স কত হবে?",
+    "options": [
+      "২৬ বছর",
+      "২৫ বছর",
+      "২৭ বছর",
+      "২৯ বছর"
+    ],
+    "correctIndex": 1,
+    "explanation": "১৫ জনের মোট বয়স = ১৫ × ২৯ = ৪৩৫ বছর। দুজনের মোট বয়স = ২ × ৫৫ = ১১০ বছর। বাকি ১৩ জনের মোট বয়স = ৪৩৫ − ১১০ = ৩২৫ বছর। গড় = ৩২৫ / ১৩ = ২৫ বছর।",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-52",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "৬ জন পুরুষ এবং ৫ জন মহিলা ৬ দিনে একটি কাজ শেষ করতে পারে, ৪ জন পুরুষ এবং ৫ জন মহিলা ঐ কাজ ৮ দিনে শেষ করতে পারে। ৮ জন পুরুষ এবং ২০ জন মহিলা ঐ কাজটি কত দিনে শেষ করতে পারবে?",
+    "options": [
+      "২",
+      "৩",
+      "৪",
+      "৫"
+    ],
+    "correctIndex": 1,
+    "explanation": "(৬M + ৫W)×৬ = (৪M + ৫W)×৮ ⇒ ৩৬M + ৩০W = ৩২M + ৪০W ⇒ ৪M = ১০W ⇒ ২M = ৫W। মোট কাজ = (৬M + ২M)×৬ = ৪৮M দিন। এখন (৮M + ২০W) = ৮M + ৮M = ১৬M। সময় লাগবে = ৪৮ / ১৬ = ৩ দিন।",
+    "topic": "ঐকিক নিয়ম ও সময়-কাজ",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-53",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের একটি বাহুর দৈর্ঘ্য ৫ মিটার হলে ত্রিভুজটির অতিভুজের দৈর্ঘ্য?",
+    "options": [
+      "√2",
+      "2√2",
+      "3√2",
+      "5√2"
+    ],
+    "correctIndex": 3,
+    "explanation": "সমকোণী সমদ্বিবাহু ত্রিভুজের সমকোণ সংলগ্ন দুটি বাহুই ৫ মিটার। পিথাগোরাসের উপপাদ্য অনুযায়ী অতিভুজ = √(৫² + ৫²) = √৫০ = 5√2 মিটার।",
+    "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-54",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "একটি বাস্তব সংখ্যা নির্ণয় করো যেন সংখ্যাটির বিপরীত সংখ্যা থেকে ঐ সংখ্যা বিয়োগ করলে বিয়োগফল সংখ্যাটির ৩ গুণ হয়।",
+    "options": [
+      "১",
+      "১/৩",
+      "২",
+      "১/২"
+    ],
+    "correctIndex": 3,
+    "explanation": "ধরি সংখ্যাটি x। প্রশ্নমতে, 1/x − x = 3x ⇒ 1/x = 4x ⇒ 4x² = 1 ⇒ x = 1/2 (অপশন অনুযায়ী ১/২)।",
+    "topic": "সমীকরণ ও অসমতা",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-55",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "x / (x² − 3x + 1) = 1 হলে, x + 1/x এর মান কত?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "x² − 3x + 1 = x ⇒ x² − 4x + 1 = 0 ⇒ উভয় পক্ষকে x দিয়ে ভাগ করে পাই, x − 4 + 1/x = 0 ⇒ x + 1/x = 4।",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-56",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "দুটি পাইপ A এবং B একযোগে ১২ ঘণ্টায় একটি ট্যাঙ্ক পূরণ করতে পারে। A পাইপ B পাইপের ১০ ঘণ্টা পূর্বে ট্যাঙ্কটি পূরণ করতে পারে। B পাইপ দ্বারা ট্যাঙ্কটি পূরণ করতে কত সময় লাগবে?",
+    "options": [
+      "২০ ঘণ্টা",
+      "২৫ ঘণ্টা",
+      "৩০ ঘণ্টা",
+      "৩৫ ঘণ্টা"
+    ],
+    "correctIndex": 2,
+    "explanation": "ধরি B-এর সময় লাগে x ঘণ্টা এবং A-এর লাগে (x − ১০) ঘণ্টা। ১/x + ১/(x−১০) = ১/১২। অপশন থেকে x = ৩০ নিলে: ১/৩০ + ১/২০ = ৫/৬০ = ১/১২। সুতরাং ৩০ ঘণ্টা।",
+    "topic": "নল ও চৌবাচ্চা",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-57",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "একটি খুঁটি ভেঙে গিয়ে ভূমির সাথে ৩০° কোণ উৎপন্ন করে। ভাঙা অংশের দৈর্ঘ্য ১৬ মিটার হলে খুঁটির দৈর্ঘ্য?",
+    "options": [
+      "২২ মিটার",
+      "২৪ মিটার",
+      "২৬ মিটার",
+      "৩২ মিটার"
+    ],
+    "correctIndex": 1,
+    "explanation": "দণ্ডায়মান অংশ h হলে, sin ৩০° = h / ১৬ ⇒ ১/২ = h / ১৬ ⇒ h = ৮ মিটার। সুতরাং সম্পূর্ণ খুঁটির দৈর্ঘ্য = দণ্ডায়মান অংশ + ভাঙা অংশ = ৮ + ১৬ = ২৪ মিটার।",
+    "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-58",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "১০ জন পুরুষ দিনে ৬ ঘণ্টা কাজ করে একটি কাজ ১৪ দিনে শেষ করতে পারে। একই কাজ ১০ দিনে শেষ করতে ১২ জন পুরুষকে দিনে কত ঘণ্টা কাজ করতে হবে?",
+    "options": [
+      "৬ ঘণ্টা",
+      "৭ ঘণ্টা",
+      "৮ ঘণ্টা",
+      "৯ ঘণ্টা"
+    ],
+    "correctIndex": 1,
+    "explanation": "M1 × H1 × D1 = M2 × H2 × D2 ⇒ ১০ × ৬ × ১৪ = ১২ × H2 × ১০ ⇒ H2 = (১০ × ৬ × ১৪) / (১২ × ১০) = ৭ ঘণ্টা।",
+    "topic": "ঐকিক নিয়ম ও সময়-কাজ",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-59",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "দুটি সংখ্যার গ.সা.গু এবং ল.সা.গু যথাক্রমে ১৫ এবং ৪২০। একটি সংখ্যা ১০৫ হলে অন্য সংখ্যাটি?",
+    "options": [
+      "৫৫",
+      "৬০",
+      "৬২",
+      "৬৫"
+    ],
+    "correctIndex": 1,
+    "explanation": "দুটি সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু। অতএব অপর সংখ্যাটি = (১৫ × ৪২০) / ১০৫ = ৬০।",
+    "topic": "ল.সা.গু ও গ.সা.গু",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-60",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "একটি বৃত্তস্থ বর্গক্ষেত্রের বাহুর দৈর্ঘ্য 2 সেমি। বৃত্তের ক্ষেত্রফল কত?",
+    "options": [
+      "π",
+      "2√2π",
+      "2π",
+      "π²"
+    ],
+    "correctIndex": 2,
+    "explanation": "বৃত্তস্থ বর্গক্ষেত্রের কর্ণ = বৃত্তের ব্যাস = a√2 = 2√2 সেমি। সুতরাং ব্যাসার্ধ r = √2 সেমি। বৃত্তের ক্ষেত্রফল = πr² = π(√2)² = 2π বর্গ সেমি।",
+    "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-61",
+    "subjectId": "bangladesh",
+    "chapter": "প্রাচীন বাংলা, ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "নিচের কোনটি বাংলাদেশকে স্বীকৃতিদানকারী প্রথম সমাজতান্ত্রিক দেশ?",
+    "options": [
+      "আয়ারল্যান্ড",
+      "বুলগেরিয়া",
+      "পূর্ব জার্মানি",
+      "সোভিয়েত ইউনিয়ন"
+    ],
+    "correctIndex": 2,
+    "explanation": "বাংলাদেশকে স্বীকৃতিদানকারী প্রথম সমাজতান্ত্রিক ও প্রথম ইউরোপীয় দেশ হলো পূর্ব জার্মানি (১১ জানুয়ারি ১৯৭২)।",
+    "topic": "মহান মুক্তিযুদ্ধ, সেক্টর ও খেতাব",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-62",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের সংবিধান ও শাসনব্যবস্থা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "১৯৭১ সালে স্বাধীনতা পরবর্তী সময়ে বাংলাদেশে কয়টি বিভাগ ছিল?",
+    "options": [
+      "চারটি",
+      "পাঁচটি",
+      "ছয়টি",
+      "তিনটি"
+    ],
+    "correctIndex": 0,
+    "explanation": "১৯৭১ সালে স্বাধীনতা অর্জনের সময় বাংলাদেশে ৪টি বিভাগ ছিল: ঢাকা, চট্টগ্রাম, রাজশাহী এবং খুলনা।",
+    "topic": "প্রশাসনিক কাঠামো, জেলা ও বিভাগ",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-63",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "পদ্মা সেতুর দৈর্ঘ্য কত?",
+    "options": [
+      "৬.১০ কিলোমিটার",
+      "৬.৫ কিলোমিটার",
+      "৬.৮ কিলোমিটার",
+      "৬.১৫ কিলোমিটার"
+    ],
+    "correctIndex": 3,
+    "explanation": "মূল পদ্মা বহুমুখী সেতুর দৈর্ঘ্য ৬.১৫ কিলোমিটার এবং প্রস্থ ১৮.১০ মিটার।",
+    "topic": "মেগা প্রকল্প ও যোগাযোগ",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-64",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "বাংলাদেশ সরকার এ পর্যন্ত কতটি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করেছে?",
+    "options": [
+      "৬টি",
+      "৭টি",
+      "৮টি",
+      "৯টি"
+    ],
+    "correctIndex": 2,
+    "explanation": "অষ্টম পঞ্চবার্ষিক পরিকল্পনা (জুলাই ২০২০ – জুন ২০২৫) পর্যন্ত বাংলাদেশ সরকার মোট ৮টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করেছে।",
+    "topic": "জাতীয় বাজেট, মুদ্রা ও ব্যাংকিং",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-65",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "২০২১ সালের প্রশ্ন অনুযায়ী যুক্তরাষ্ট্রের ভাইস প্রেসিডেন্ট কে ছিলেন?",
+    "options": [
+      "হিলারি ক্লিনটন",
+      "কন্ডোলিৎসা রাইস",
+      "কমলা হ্যারিস",
+      "ন্যান্সি পেলোসি"
+    ],
+    "correctIndex": 2,
+    "explanation": "২০২১ সালে (৪৬তম প্রেসিডেন্ট জো বাইডেনের সময়) কমলা হ্যারিস যুক্তরাষ্ট্রের প্রথম নারী ভাইস প্রেসিডেন্ট হিসেবে দায়িত্ব পালন করেন।",
+    "topic": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-66",
+    "subjectId": "bangladesh",
+    "chapter": "প্রাচীন বাংলা, ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 4 (ফিল্ড অফিসার)",
+    "question": "ভারতবর্ষে ব্রিটিশ শাসনের অবসান হয় কত সালে?",
+    "options": [
+      "১৯৬৭ সালে",
+      "১৯৭১ সালে",
+      "১৯৫২ সালে",
+      "১৯৪৭ সালে"
+    ],
+    "correctIndex": 3,
+    "explanation": "১৯৪৭ সালের ১৪ ও ১৫ আগস্ট ভারত ও পাকিস্তান স্বাধীন রাষ্ট্র হিসেবে আত্মপ্রকাশ করার মধ্য দিয়ে ভারতবর্ষে প্রায় ২০০ বছরের ব্রিটিশ শাসনের অবসান হয়।",
+    "topic": "মহান মুক্তিযুদ্ধ, সেক্টর ও খেতাব",
+    "pdfPage": 4,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-67",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "বাংলাদেশের উপর দিয়ে কোন রেখাটি গিয়েছে?",
+    "options": [
+      "বিষুব রেখা",
+      "আন্তর্জাতিক তারিখ রেখা",
+      "মকরক্রান্তি রেখা",
+      "কর্কটক্রান্তি রেখা"
+    ],
+    "correctIndex": 3,
+    "explanation": "বাংলাদেশের প্রায় মধ্যভাগ দিয়ে ২৩.৫° উত্তর অক্ষাংশ অর্থাৎ কর্কটক্রান্তি রেখা (Tropic of Cancer) অতিক্রম করেছে।",
+    "topic": "অবস্থান, সীমানা ও পাহাড়-দ্বীপ",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-68",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "২০২১ সালে জাতিসংঘ কর্তৃক কোন পুরস্কার প্রদান করা হয়েছিল?",
+    "options": [
+      "SDG Progress Award",
+      "MDG Progress Award",
+      "নারীর ক্ষমতায়ন",
+      "দারিদ্র বিমোচন"
+    ],
+    "correctIndex": 0,
+    "explanation": "জাতিসংঘের সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (SDSN) ২০২১ সালের সেপ্টেম্বরে SDG অর্জনে অগ্রগতির জন্য SDG Progress Award প্রদান করে।",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-69",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "বাংলাদেশে বর্তমানে কতটি আন্তর্জাতিক বিমানবন্দর আছে?",
+    "options": [
+      "১টি",
+      "২টি",
+      "৩টি",
+      "৪টি"
+    ],
+    "correctIndex": 2,
+    "explanation": "বাংলাদেশে ৩টি আন্তর্জাতিক বিমানবন্দর রয়েছে: হযরত শাহজালাল (ঢাকা), শাহ আমানত (চট্টগ্রাম) এবং ওসমানী আন্তর্জাতিক বিমানবন্দর (সিলেট)।",
+    "topic": "মেগা প্রকল্প ও যোগাযোগ",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-70",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনের রাজনৈতিক দল কোনটি?",
+    "options": [
+      "ইউনাইটেড রাশিয়া",
+      "ন্যাশনাল ইউনাইটেড ফ্রন্ট",
+      "কমিউনিস্ট পার্টি",
+      "ন্যাশনাল ফ্রন্ট"
+    ],
+    "correctIndex": 0,
+    "explanation": "ভ্লাদিমির পুতিনের রাজনৈতিক দলের নাম ‘ইউনাইটেড রাশিয়া’ (United Russia)।",
+    "topic": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-71",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "কত সালে প্রথম ফুটবল বিশ্বকাপ অনুষ্ঠিত হয়?",
+    "options": [
+      "১৮৯৬",
+      "১৯১৪",
+      "১৯৩০",
+      "১৯৭০"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্রথম ফিফা ফুটবল বিশ্বকাপ ১৯৩০ সালে উরুগুয়েতে অনুষ্ঠিত হয় এবং উরুগুয়ে চ্যাম্পিয়ন হয়।",
+    "topic": "আন্তর্জাতিক ক্রীড়া ও অলিম্পিক",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-72",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "বঙ্গবন্ধু স্যাটেলাইট-১ কোন স্পেস সেন্টার থেকে উৎক্ষেপণ করা হয়?",
+    "options": [
+      "কেপ ক্যানাভেরাল স্পেস লাঞ্চ সেন্টার",
+      "স্টেনিস স্পেস সেন্টার",
+      "জন্সন স্পেস সেন্টার",
+      "কেনেডি স্পেস সেন্টার"
+    ],
+    "correctIndex": 3,
+    "explanation": "১১ মে ২০১৮ (বাংলাদেশ সময় ১২ মে) যুক্তরাষ্ট্রের ফ্লোরিডার কেনেডি স্পেস সেন্টার থেকে স্পেসএক্স-এর ফ্যালকন-৯ রকেটের মাধ্যমে এটি উৎক্ষেপণ করা হয়।",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-73",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "ASEAN ন্যাশনাল এর সদস্য সংখ্যা কয়টি?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correctIndex": 0,
+    "explanation": "১৯৬৭ সালে প্রতিষ্ঠিত দক্ষিণ-পূর্ব এশীয় জাতিসংঘ (ASEAN)-এর প্রতিষ্ঠিত সদস্য রাষ্ট্র ১০টি। (প্রশ্নপত্রের উত্তর অনুযায়ী ১০)।",
+    "topic": "সার্ক, আসিয়ান, ওআইসি ও আঞ্চলিক জোট",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-74",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "AUKUS জোটের সদস্য কারা?",
+    "options": [
+      "চীন, রাশিয়া, পাকিস্তান",
+      "জাপান, যুক্তরাষ্ট্র, অস্ট্রেলিয়া, ভারত",
+      "যুক্তরাষ্ট্র, অস্ট্রেলিয়া, যুক্তরাজ্য",
+      "অস্ট্রেলিয়া, যুক্তরাজ্য, ভারত"
+    ],
+    "correctIndex": 2,
+    "explanation": "AUKUS হলো অস্ট্রেলিয়া (AU), যুক্তরাজ্য (UK) এবং যুক্তরাষ্ট্র (US)-এর মধ্যে ২০২১ সালের সেপ্টেম্বরে গঠিত ত্রিপক্ষীয় নিরাপত্তা জোট।",
+    "topic": "সার্ক, আসিয়ান, ওআইসি ও আঞ্চলিক জোট",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-75",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "'RAM' কী?",
+    "options": [
+      "Random Access Memory",
+      "Read Only Memory",
+      "Readable Memory",
+      "Random Adaptive Memory"
+    ],
+    "correctIndex": 0,
+    "explanation": "RAM-এর পূর্ণরূপ Random Access Memory। এটি কম্পিউটারের একটি অস্থায়ী বা ভোলাটাইল (Volatile) প্রাইমারি মেমোরি।",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-76",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "'LAN' কী?",
+    "options": [
+      "Local Action Network",
+      "Local Apple Network",
+      "Local Action News",
+      "Local Area Networking"
+    ],
+    "correctIndex": 3,
+    "explanation": "LAN-এর প্রচলিত পূর্ণরূপ Local Area Network (অপশনে Local Area Networking)। (মূল প্রশ্নপত্রে মুদ্রণজনিত কারণে উ. ক থাকলেও প্রকৃত সঠিক উত্তর Local Area Network/Networking)।",
+    "topic": "নেটওয়ার্ক টপোলজি, প্রোটোকল ও ডিভাইস",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-77",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "'Blue economy' কোন বিষয়ের সাথে জড়িত?",
+    "options": [
+      "সমুদ্র মাছ এর ব্যবসা এর সাথে",
+      "সমুদ্র গবেষণার সাথে",
+      "সমুদ্রের সম্পদ নির্ভর অর্থনীতির সাথে",
+      "সমুদ্র ভ্রমণ এর সাথে"
+    ],
+    "correctIndex": 2,
+    "explanation": "সমুদ্রের টেকসই সম্পদ আহরণ ও সমুদ্রকেন্দ্রিক অর্থনৈতিক কার্যক্রমকে Blue Economy (সুনীল অর্থনীতি) বলা হয়।",
+    "topic": "বিশ্ব বাণিজ্য ও পরিবেশ সম্মেলন",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-78",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "বাংলা ভাষায় প্রথম সংবাদপত্রের নাম কী?",
+    "options": [
+      "আজাদ",
+      "বঙ্গদর্শন",
+      "বেঙ্গল গেজেট",
+      "সমাচার দর্পণ"
+    ],
+    "correctIndex": 3,
+    "explanation": "১৮১৮ সালের ২৩ মে জন ক্লার্ক মার্শম্যানের সম্পাদনায় শ্রীরামপুর মিশন থেকে প্রকাশিত সাপ্তাহিক ‘সমাচার দর্পণ’ বাংলা ভাষার প্রথম সংবাদপত্র।",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-79",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "'A Daughter Tale' কী?",
+    "options": [
+      "চলচ্চিত্র",
+      "নাটক",
+      "গান",
+      "গ্রন্থ"
+    ],
+    "correctIndex": 0,
+    "explanation": "‘Hasina: A Daughter’s Tale’ একটি প্রামাণ্য চলচ্চিত্র (ডকুড্রামা), যা পরিচালনা করেছেন পিপলু খান।",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  },
+  {
+    "id": "fo-2021-80",
+    "subjectId": "science_ict",
+    "chapter": "পদার্থ ও রসায়ন বিজ্ঞান",
+    "examSet": "এনএসআই ফিল্ড অফিসার ২০২১",
+    "examDate": "০৮.১০.২০২১",
+    "pdfPageRef": "পৃষ্ঠা 5 (ফিল্ড অফিসার)",
+    "question": "তাপ ইঞ্জিনের কাজ কী?",
+    "options": [
+      "যান্ত্রিকশক্তিকে তাপশক্তিতে রূপান্তর",
+      "তাপশক্তিকে যান্ত্রিকশক্তিতে রূপান্তর",
+      "বিদ্যুৎশক্তিকে যান্ত্রিক শক্তিতে রূপান্তর",
+      "তাপশক্তিকে বিদ্যুৎ শক্তিতে রূপান্তর"
+    ],
+    "correctIndex": 1,
+    "explanation": "তাপ ইঞ্জিন (Heat Engine) তাপশক্তি গ্রহণ করে তা দিয়ে কাজ সম্পাদন করে অর্থাৎ তাপশক্তিকে যান্ত্রিকশক্তিতে রূপান্তর করে।",
+    "topic": "বল, গতি, শব্দ, আলো ও বিদ্যুৎ",
+    "pdfPage": 5,
+    "questionFormat": "mcq"
+  }
+]

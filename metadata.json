@@ -1,0 +1,6 @@
+{
+  "name": "NSI PrepDesk — Job Question Bank & Mock Exam",
+  "description": "Offline-ready NSI & Bangladesh Government Job Question Bank with chapter-wise reading mode, detailed Bengali explanations, timed mock tests with negative marking, mistake bank, and deep topic research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

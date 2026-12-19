@@ -1,0 +1,2006 @@
+[
+  {
+    "id": "nsi-ad-2017-01",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "topic": "ধ্বনি ও বর্ণমালা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলা ভাষায় তিনটি মৌলিক অংশ রয়েছে—এগুলো কী কী?",
+    "options": [
+      "ধ্বনি, শব্দ, বাক্য",
+      "শব্দ, ধ্বনি, সমাস",
+      "অনুসর্গ, উপসর্গ, শব্দ",
+      "ধ্বনি, শব্দ, বর্ণ"
+    ],
+    "correctIndex": 0,
+    "explanation": "প্রশ্নপত্রে তিনটির কথা বলা হলেও ব্যাকরণ মতে প্রতিটি ভাষার মৌলিক অংশ চারটি: ১. ধ্বনি, ২. শব্দ, ৩. বাক্য ও ৪. অর্থ। প্রদত্ত বিকল্পের মধ্যে 'ধ্বনি, শব্দ, বাক্য' সঠিক উত্তর।"
+  },
+  {
+    "id": "nsi-ad-2017-02",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বিপরীতার্থক শব্দ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'গরল' শব্দের বিপরীত শব্দ কী?",
+    "options": [
+      "মৃত",
+      "অমৃত",
+      "গরল",
+      "গরজ"
+    ],
+    "correctIndex": 1,
+    "explanation": "'গরল' অর্থ বিষ; এর বিপরীত শব্দ 'অমৃত'। অনুরূপ বিপরীত শব্দ: জীবিত-মৃত, দুষ্ট-শিষ্ট, আকুঞ্চন-প্রসারণ, বিদিত-অজ্ঞাত, ঔদার্য-কার্পণ্য।"
+  },
+  {
+    "id": "nsi-ad-2017-03",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "topic": "পদ প্রকরণ ও ক্রিয়ার কাল",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "\"এ এক বিরাট সত্য\"—এখানে 'সত্য' কোন পদ রূপে ব্যবহৃত হয়েছে?",
+    "options": [
+      "বিশেষ্য",
+      "বিশেষণ",
+      "অব্যয়",
+      "বিশেষণের বিশেষণ"
+    ],
+    "correctIndex": 0,
+    "explanation": "সাধারণত 'সত্য' বিশেষণ হলেও এই বাক্যে 'সত্য' বিশেষ্য পদ হিসেবে ব্যবহৃত হয়েছে (যেমন: 'নিজের ভালো কে না চায়' বাক্যে 'ভালো' বিশেষ্য পদ)।"
+  },
+  {
+    "id": "nsi-ad-2017-04",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "topic": "দ্বন্দ্ব, কর্মধারয় ও তৎপুরুষ সমাস",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'অচেনা' কোন সমাস?",
+    "options": [
+      "দ্বিগু",
+      "দ্বন্দ্ব",
+      "কর্মধারয়",
+      "তৎপুরুষ"
+    ],
+    "correctIndex": 3,
+    "explanation": "না-বাচক নঞ্ অব্যয় (না, নেই, নাই, নয়) পূর্বে বসে যে তৎপুরুষ সমাস হয় তাকে নঞ্ তৎপুরুষ সমাস বলে। ন চেনা = অচেনা; অনুরূপ অকেজো, অজানা, নাবালক ইত্যাদি।"
+  },
+  {
+    "id": "nsi-ad-2017-05",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "topic": "কারক ও বিভক্তি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "\"গাড়ি স্টেশন ছাড়ে\"—এখানে 'স্টেশন' কোন কারকে কোন বিভক্তি?",
+    "options": [
+      "কর্তৃকারকে শূন্য",
+      "কর্মকারকে শূন্য",
+      "অপাদানে শূন্য",
+      "অধিকরণে শূন্য"
+    ],
+    "correctIndex": 2,
+    "explanation": "যা থেকে কিছু বিচ্যুত, গৃহীত, জাত বা বিরত হয় তাকে অপাদান কারক বলে। গাড়ি স্টেশন থেকে বিচ্যুত হচ্ছে বলে 'স্টেশন' অপাদান কারকে শূন্য (প্রথমা) বিভক্তি।"
+  },
+  {
+    "id": "nsi-ad-2017-06",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "রবীন্দ্রনাথ ও নজরুল",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "কবি কাজী নজরুল ইসলামকে ভারতের নিম্নোক্ত কোন জাতীয় পদক প্রদান করা হয়?",
+    "options": [
+      "পদ্মশ্রী",
+      "পদ্মভূষণ",
+      "পদ্মবিভূষণ",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 1,
+    "explanation": "কাজী নজরুল ইসলামকে ১৯৬০ সালে ভারত সরকার কর্তৃক 'পদ্মভূষণ' উপাধিতে ভূষিত করা হয় (এবং ১৯৪৫ সালে কলকাতা বিশ্ববিদ্যালয় 'জগত্তারিণী স্বর্ণপদক' দেয়)।"
+  },
+  {
+    "id": "nsi-ad-2017-07",
+    "subjectId": "bangladesh",
+    "chapter": "প্রাচীন বাংলা, ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+    "topic": "মহান মুক্তিযুদ্ধ, সেক্টর ও খেতাব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'মাটির ময়না' চলচ্চিত্রের নির্মাতা কে?",
+    "options": [
+      "আলমগীর কবির",
+      "তারেক মাসুদ",
+      "হুমায়ূন আহমেদ",
+      "মোস্তফা সারোয়ার ফারুকী"
+    ],
+    "correctIndex": 1,
+    "explanation": "২০০২ সালে নির্মিত বাংলাদেশের মুক্তিযুদ্ধভিত্তিক আন্তর্জাতিক খ্যাতিসম্পন্ন চলচ্চিত্র 'মাটির ময়না' রচনা ও পরিচালনা করেন তারেক মাসুদ (প্রযোজক ক্যাথরিন মাসুদ)।"
+  },
+  {
+    "id": "nsi-ad-2017-08",
+    "subjectId": "bangla",
+    "chapter": "পদ, কারক, বিভক্তি ও বাক্য",
+    "topic": "বচন, লিঙ্গ ও নির্দেশক",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "লিঙ্গান্তর হয় না এমন শব্দ কোনটি?",
+    "options": [
+      "নদ",
+      "কবিরাজ",
+      "ননদ",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 1,
+    "explanation": "নিত্য পুরুষবাচক শব্দের স্ত্রীবাচক রূপ হয় না। যেমন: কবিরাজ, যোদ্ধা, সেনাপতি, ঢাকী, কৃতদার, রাষ্ট্রপতি, বিচারপতি ইত্যাদি।"
+  },
+  {
+    "id": "nsi-ad-2017-09",
+    "subjectId": "bangla",
+    "chapter": "ধ্বনি, বর্ণ ও বানান",
+    "topic": "শুদ্ধ বানান ও প্রমিত রূপ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "নির্ভুল বানান কোনটি?",
+    "options": [
+      "মুহুর্মুহু",
+      "মুহুর্মুহ",
+      "মুহর্মহু",
+      "মুহর্মুহু"
+    ],
+    "correctIndex": 0,
+    "explanation": "শুদ্ধ বানান: মুহুর্মুহু (প্রথম দুটি উ-কার হ্রস্ব-উকার: মু + হু + র্মু + হু)।"
+  },
+  {
+    "id": "nsi-ad-2017-10",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "প্রাচীন ও মধ্যযুগ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলা সাহিত্যের প্রথম নারী কবি কে?",
+    "options": [
+      "বেগম সুফিয়া কামাল",
+      "মহাশ্বেতা দেবী",
+      "চন্দ্রাবতী",
+      "পদ্মাবতী"
+    ],
+    "correctIndex": 2,
+    "explanation": "ষোড়শ শতকের কিশোরগঞ্জের কবি চন্দ্রাবতী (দ্বিজ বংশীদাসের কন্যা) বাংলা সাহিত্যের প্রথম নারী কবি এবং রামায়ণের প্রথম মহিলা অনুবাদক।"
+  },
+  {
+    "id": "nsi-ad-2017-11",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিখ্যাত ব্যক্তিত্ব, পুরস্কার ও নোবেল",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ওমর খৈয়াম কোন দেশের কবি?",
+    "options": [
+      "পাকিস্তান",
+      "ইরাক",
+      "তুরস্ক",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 3,
+    "explanation": "ওমর খৈয়াম (১০৪৮–১১৩১) ইরানের (পারস্যের) প্রখ্যাত কবি, গণিতজ্ঞ ও জ্যোতির্বিদ। বিকল্পে ইরান না থাকায় সঠিক উত্তর 'কোনোটিই নয়'। তাঁর বিখ্যাত কাব্য 'রুবাইয়াত-ই-ওমর খৈয়াম'।"
+  },
+  {
+    "id": "nsi-ad-2017-12",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বাক্য সংকোচন (এককথায় প্রকাশ)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "চেটে খাওয়া যায় যা—",
+    "options": [
+      "চাটনি",
+      "চোষ্য",
+      "লেহ্য",
+      "চর্ব্য"
+    ],
+    "correctIndex": 2,
+    "explanation": "চেটে খাবার যোগ্য = লেহ্য; চিবিয়ে খাবার যোগ্য = চর্ব্য; চুষে খাবার যোগ্য = চোষ্য; পান করার যোগ্য = পেয়।"
+  },
+  {
+    "id": "nsi-ad-2017-13",
+    "subjectId": "bangla",
+    "chapter": "সন্ধি, সমাস ও প্রকৃতি-প্রত্যয়",
+    "topic": "বিসর্গ ও নিপাতনে সিদ্ধ সন্ধি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 35,
+    "pdfPageRef": "পৃষ্ঠা 35 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সন্ধি বিচ্ছেদ করুন— 'পুরস্কার'",
+    "options": [
+      "পুর + কার",
+      "পুর + ষ্কার",
+      "পুরঃ + কার",
+      "পুরস + কার"
+    ],
+    "correctIndex": 2,
+    "explanation": "অ/আ-ধ্বনির পর বিসর্গ এবং তার পরে ক, খ, প, ফ থাকলে বিসর্গ স্থানে দন্ত্য 'স' হয়। যেমন: পুরঃ + কার = পুরস্কার, তিরঃ + কার = তিরস্কার।"
+  },
+  {
+    "id": "nsi-ad-2017-14",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বাগধারা ও প্রবাদ-প্রবচন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'চোখের বালি'-এর অর্থ কী?",
+    "options": [
+      "চোখের পীড়া",
+      "শত্রু",
+      "চোখের দৃষ্টি ক্ষয়",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 1,
+    "explanation": "'চোখের বালি' বাগধারাটির অর্থ চক্ষুশূল বা অপ্রিয় ব্যক্তি / শত্রু।"
+  },
+  {
+    "id": "nsi-ad-2017-15",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বাক্য সংকোচন (এককথায় প্রকাশ)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'কৃতঘ্ন' শব্দের অর্থ কী?",
+    "options": [
+      "যে উপকারীর উপকার করে না",
+      "যে উপকারীর অপকার করে",
+      "যে উপকারীর উপকার স্বীকার করে না",
+      "যে উপকারীর উপকার ভুলে যায়"
+    ],
+    "correctIndex": 1,
+    "explanation": "যে উপকারীর অপকার করে = কৃতঘ্ন; যে উপকারীর উপকার স্বীকার করে না = অকৃতজ্ঞ; যে উপকারীর উপকার স্বীকার করে = কৃতজ্ঞ।"
+  },
+  {
+    "id": "nsi-ad-2017-16",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বাক্য সংকোচন (এককথায় প্রকাশ)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাক্য সংকোচন করুন— 'চক্ষু দ্বারা গৃহীত'",
+    "options": [
+      "প্রত্যক্ষ",
+      "সম্মুখ",
+      "চাক্ষুষ",
+      "প্রত্যক্ষদর্শী"
+    ],
+    "correctIndex": 2,
+    "explanation": "'চক্ষু দ্বারা গৃহীত' এর এককথায় প্রকাশ হলো 'চাক্ষুষ'।"
+  },
+  {
+    "id": "nsi-ad-2017-17",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "\"মোদের গরব, মোদের আশা, আমরি বাংলা ভাষা\"—চরণটি কার লেখা?",
+    "options": [
+      "রবীন্দ্রনাথ ঠাকুর",
+      "কাজী নজরুল ইসলাম",
+      "বেগম সুফিয়া কামাল",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 3,
+    "explanation": "বিখ্যাত দেশাত্মবোধক গানটির রচয়িতা অতুলপ্রসাদ সেন। প্রদত্ত অপশনগুলোতে তাঁর নাম না থাকায় 'কোনোটিই নয়' সঠিক উত্তর।"
+  },
+  {
+    "id": "nsi-ad-2017-18",
+    "subjectId": "bangla",
+    "chapter": "বাংলা সাহিত্য",
+    "topic": "সাহিত্যকর্ম, পত্র-পত্রিকা ও উক্তি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "\"বাংলা নারী জাগরণের পথিকৃৎ বেগম রোকেয়া\"-এর জন্ম কোন জেলায়?",
+    "options": [
+      "রাজশাহী",
+      "রংপুর",
+      "দিনাজপুর",
+      "কুষ্টিয়া"
+    ],
+    "correctIndex": 1,
+    "explanation": "বেগম রোকেয়া সাখাওয়াত হোসেন ১৮৮০ সালের ৯ ডিসেম্বর রংপুর জেলার মিঠাপুকুর উপজেলার পায়রাবন্দ গ্রামে জন্মগ্রহণ করেন এবং ১৯৩২ সালের ৯ ডিসেম্বর মৃত্যুবরণ করেন।"
+  },
+  {
+    "id": "nsi-ad-2017-19",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "বাক্য সংকোচন (এককথায় প্রকাশ)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "যা স্থায়ী নয়—",
+    "options": [
+      "অস্থায়ী",
+      "ক্ষণস্থায়ী",
+      "ক্ষণিক",
+      "নশ্বর"
+    ],
+    "correctIndex": 0,
+    "explanation": "প্রশ্নপত্রে মুদ্রিত উত্তর 'অস্থায়ী' দেওয়া আছে; তবে ব্যাকরণের প্রমিত বাক্য সংকোচন গ্রন্থে 'যা স্থায়ী নয় = অস্থায়ী/ক্ষণস্থায়ী' এবং 'যা নশ্বর = ক্ষয়শীল' রূপেও ব্যবহৃত হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-20",
+    "subjectId": "bangla",
+    "chapter": "বাগধারা, এককথায় প্রকাশ ও সমার্থক-বিপরীত",
+    "topic": "সমার্থক ও ভিন্নার্থক শব্দ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'আমানত' শব্দের অর্থ কী?",
+    "options": [
+      "কথা রাখা",
+      "সততা",
+      "গচ্ছিত",
+      "বিশ্বাস"
+    ],
+    "correctIndex": 2,
+    "explanation": "'আমানত' অর্থ কারো কাছে সুরক্ষিতভাবে গচ্ছিত রাখা অর্থ বা বস্তু।"
+  },
+  {
+    "id": "nsi-ad-2017-21",
+    "subjectId": "english",
+    "chapter": "Preposition & Articles",
+    "topic": "Appropriate Preposition",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "There is no alternative — training.",
+    "options": [
+      "to",
+      "for",
+      "then",
+      "of"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alternative (noun) এর পর appropriate preposition হিসেবে 'to' বসে। অর্থাৎ alternative to something (বিকল্প)।"
+  },
+  {
+    "id": "nsi-ad-2017-22",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Clause & Transformation (Simple/Complex/Compound)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Cricket is a very exciting game. (Transform this sentence into exclamatory one)",
+    "options": [
+      "How exciting is cricket game!",
+      "How an exciting game cricket is!",
+      "What an exciting game cricket is!",
+      "What an exciting is cricket game!"
+    ],
+    "correctIndex": 2,
+    "explanation": "Assertive বাক্যে 'a very' থাকলে Exclamatory করার সময় 'What a/an + adjective + noun + subject + verb!' গঠনে রূপান্তর করতে হয়: What an exciting game cricket is!"
+  },
+  {
+    "id": "nsi-ad-2017-23",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Subject-Verb Agreement",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of my friends are a lawyer",
+      "One of my friends is a lawyer",
+      "One of my friend is a lawyer",
+      "One of my friends are lawyer"
+    ],
+    "correctIndex": 1,
+    "explanation": "'One of + plural noun' এর পরে verb singular হয়। তাই 'One of my friends is a lawyer' সঠিক বাক্য।"
+  },
+  {
+    "id": "nsi-ad-2017-24",
+    "subjectId": "english",
+    "chapter": "English Literature",
+    "topic": "Quotes, Plays & Poems",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'Othello' is a Shakespeare's play about —.",
+    "options": [
+      "A Jew",
+      "A Roman",
+      "A Turk",
+      "A Moor"
+    ],
+    "correctIndex": 3,
+    "explanation": "উইলিয়াম শেক্সপিয়ারের ট্র্যাজেডি 'Othello' (The Tragedy of Othello, the Moor of Venice) ভেনিসের মুর (Moor) সেনাপতি ওথেলোকে নিয়ে রচিত।"
+  },
+  {
+    "id": "nsi-ad-2017-25",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Idioms, Phrases & Phrasal Verbs",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "\"To do away with\" means —",
+    "options": [
+      "To respect",
+      "To start",
+      "To get rid of",
+      "To drive off"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Do away with' একটি phrasal verb, যার অর্থ পরিত্যাগ করা, বিলোপ করা বা মুক্তি পাওয়া (to get rid of / abolish)।"
+  },
+  {
+    "id": "nsi-ad-2017-26",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Right Form of Verbs & Conditionals",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "He talked as if he — everything.",
+    "options": [
+      "has known",
+      "had known",
+      "knows",
+      "knew"
+    ],
+    "correctIndex": 1,
+    "explanation": "As if / as though-এর আগের অংশ Past Indefinite (talked) হলে পরের অংশ Past Perfect (had + V3) হয়। (মূল বইতে knew দাগানো থাকলেও গ্রামার অনুযায়ী 'had known' সঠিক, উভয় বিষয়ই নোট করা হলো)।"
+  },
+  {
+    "id": "nsi-ad-2017-27",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Sentence Correction & Usage",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Which one is correct?",
+    "options": [
+      "I, you and he are present",
+      "You, he and I are present",
+      "You, he and I am present",
+      "He, you and I am present"
+    ],
+    "correctIndex": 1,
+    "explanation": "ভালো বা সাধারণ কাজে ২য় পুরুষ + ৩য় পুরুষ + ১ম পুরুষ (২৩১ নিয়ম) অনুসারে Pronoun বসে এবং plural verb নেয়: You, he and I are present."
+  },
+  {
+    "id": "nsi-ad-2017-28",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "topic": "Noun & Gender/Number",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "What type of noun is 'kindness'?",
+    "options": [
+      "Proper",
+      "Common",
+      "Abstract",
+      "Material"
+    ],
+    "correctIndex": 2,
+    "explanation": "গুণ, অবস্থা বা ভাববাচক নামকে Abstract Noun বলে। দয়া বা kindness হলো একটি গুণ, তাই এটি Abstract Noun।"
+  },
+  {
+    "id": "nsi-ad-2017-29",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Spelling Correction",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Which one is the correct spelling?",
+    "options": [
+      "Cigartet",
+      "Ciggaret",
+      "Cigarette",
+      "Cigarete"
+    ],
+    "correctIndex": 2,
+    "explanation": "সঠিক বানান হলো C-i-g-a-r-e-t-t-e (Cigarette)।"
+  },
+  {
+    "id": "nsi-ad-2017-30",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Sentence Correction & Usage",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'Green House' effect is the cause of —",
+    "options": [
+      "Over temperature",
+      "Sudden rise of temperature",
+      "Gradual rise of temperature",
+      "Emission of gases"
+    ],
+    "correctIndex": 3,
+    "explanation": "মূল উত্তরপত্রে 'Emission of gases' চিহ্নিত আছে; তবে বৈজ্ঞানিকভাবে গ্রিনহাউস প্রভাব তাপমাত্রার ক্রমশ বৃদ্ধি (Gradual rise of temperature)-এর কারণ হয় এবং গ্যাস নিঃসরণের ফলে গ্রিনহাউস প্রভাব সৃষ্টি হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-31",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Tense & Sequence of Tense",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "While he — along the road, a snake bit him. (প্রশ্নে মুদ্রণত্রুটি: Which)",
+    "options": [
+      "walked",
+      "had walked",
+      "was walking",
+      "had been walking"
+    ],
+    "correctIndex": 2,
+    "explanation": "অতীতে কোনো চলমান কাজের মাঝে আরেকটি কাজ ঘটলে চলমান অংশটিতে Past Continuous Tense (was walking) ব্যবহৃত হয়। (প্রশ্নে মুদ্রণজনিত 'Which' আসলে 'While')।"
+  },
+  {
+    "id": "nsi-ad-2017-32",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "topic": "Pronoun & Determiner",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Nobel Prize is considered the highest honour — can be achieved in certain fields of work.",
+    "options": [
+      "which",
+      "that",
+      "it",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": "প্রশ্নপত্রে নির্ধারিত উত্তর 'which' দেওয়া আছে; তবে superlative degree ('highest honour') থাকায় প্রমিত ইংরেজিতে relative pronoun 'that'-ও প্রচলিত।"
+  },
+  {
+    "id": "nsi-ad-2017-33",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Clause & Transformation (Simple/Complex/Compound)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Emperor Akbar —, was a son of Humayun.",
+    "options": [
+      "who is a great ruler",
+      "who was a great ruler",
+      "a great ruler",
+      "whom we all know"
+    ],
+    "correctIndex": 1,
+    "explanation": "অতীতকালের ঐতিহাসিক বর্ণনা এবং প্রধান ক্রিয়া 'was' থাকায় মাঝখানের অপ্রধান বাক্যাংশে past tense 'who was a great ruler' অথবা noun in apposition 'a great ruler' বসে। উত্তরপত্রে (খ) চিহ্নিত।"
+  },
+  {
+    "id": "nsi-ad-2017-34",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "topic": "Pronoun & Determiner",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "I cut myself, here 'myself' is a/an —",
+    "options": [
+      "Pronoun",
+      "Adjective",
+      "Adverb",
+      "Reflexive pronoun"
+    ],
+    "correctIndex": 3,
+    "explanation": "-self বা -selves যুক্ত হয়ে যখন Subject ও Object একই ব্যক্তিকে নির্দেশ করে তখন তাকে Reflexive Pronoun বলে (myself)।"
+  },
+  {
+    "id": "nsi-ad-2017-35",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Tag Question & Degree",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Which one is not an example of comparative degree?",
+    "options": [
+      "Upper",
+      "Less",
+      "Worst",
+      "Highest"
+    ],
+    "correctIndex": 2,
+    "explanation": "প্রদত্ত বিকল্পের মধ্যে 'Worst' (এবং Highest) Superlative degree। মূল উত্তরপত্রে (গ) চিহ্নিত করা হয়েছে।"
+  },
+  {
+    "id": "nsi-ad-2017-36",
+    "subjectId": "english",
+    "chapter": "Sentence Structure, Correction & Transformation",
+    "topic": "Subject-Verb Agreement",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "It is you who — to blame.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "were"
+    ],
+    "correctIndex": 2,
+    "explanation": "Relative pronoun (who)-এর পরবর্তী verb এর antecedent (you) অনুযায়ী বসে এবং চিরন্তন/বর্তমান সত্য বাক্যে 'are' সঠিক।"
+  },
+  {
+    "id": "nsi-ad-2017-37",
+    "subjectId": "english",
+    "chapter": "Parts of Speech & Determiners",
+    "topic": "Noun & Gender/Number",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Which one is a masculine gender?",
+    "options": [
+      "Cow",
+      "Ox",
+      "Bitch",
+      "Hen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cow, Bitch এবং Hen হলো Feminine gender; একমাত্র 'Ox' হলো Masculine gender।"
+  },
+  {
+    "id": "nsi-ad-2017-38",
+    "subjectId": "english",
+    "chapter": "Vocabulary, Idioms & Translation",
+    "topic": "Synonyms",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "What is the synonym of 'competent'?",
+    "options": [
+      "Expert",
+      "Capable",
+      "Prudent",
+      "Hard working"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Competent' অর্থ যোগ্য বা সক্ষম; এর সমার্থক শব্দ হলো 'Capable'।"
+  },
+  {
+    "id": "nsi-ad-2017-39",
+    "subjectId": "english",
+    "chapter": "Tense, Voice & Narration",
+    "topic": "Right Form of Verbs & Conditionals",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "I wish if I — a cricketer.",
+    "options": [
+      "was",
+      "am",
+      "is",
+      "were"
+    ],
+    "correctIndex": 3,
+    "explanation": "অবাস্তব ইচ্ছা বা কল্পনা (I wish / Unreal past) বোঝাতে Subject যা-ই হোক না কেন be verb হিসেবে 'were' বসে।"
+  },
+  {
+    "id": "nsi-ad-2017-40",
+    "subjectId": "english",
+    "chapter": "English Literature",
+    "topic": "Quotes, Plays & Poems",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Shakespeare is known mostly for his —",
+    "options": [
+      "Poetry",
+      "Drama",
+      "Novels",
+      "Films"
+    ],
+    "correctIndex": 1,
+    "explanation": "উইলিয়াম শেক্সপিয়ার বিশ্বসাহিত্যে প্রধানত তাঁর নাটকের (Drama—৩৭টি নাটক) জন্য সর্বাধিক পরিচিত।"
+  },
+  {
+    "id": "nsi-ad-2017-41",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "শিল্প, বাণিজ্য ও রপ্তানি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশের পোশাক খাতের প্রধান বৈদেশিক বাজার কোন দেশে?",
+    "options": [
+      "যুক্তরাষ্ট্র",
+      "যুক্তরাজ্য",
+      "জাপান",
+      "চীন"
+    ],
+    "correctIndex": 0,
+    "explanation": "একক দেশ হিসেবে বাংলাদেশের তৈরি পোশাক খাতের বৃহত্তম বৈদেশিক বাজার হলো যুক্তরাষ্ট্র (USA)।"
+  },
+  {
+    "id": "nsi-ad-2017-42",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "মহাদেশ, দেশ, রাজধানী ও মুদ্রা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলা ভাষাকে দেশের দ্বিতীয় ভাষার মর্যাদা দিয়েছে কোন দেশ?",
+    "options": [
+      "লাইবেরিয়া",
+      "পশ্চিমবঙ্গ",
+      "সিয়েরালিওন",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 2,
+    "explanation": "২০০২ সালে পশ্চিম আফ্রিকার দেশ সিয়েরা লিওনে জাতিসংঘ শান্তিরক্ষী বাহিনীতে বাংলাদেশি সেনাদের অবদানের স্বীকৃতিস্বরূপ বাংলাকে সম্মানসূচক সরকারি/দ্বিতীয় ভাষার মর্যাদা দেওয়া হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-43",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "জনসংখ্যা, উপজাতি ও প্রত্নতত্ত্ব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 36,
+    "pdfPageRef": "পৃষ্ঠা 36 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সুচিত্রা সেনের পৈত্রিক নিবাস কোথায়?",
+    "options": [
+      "আসাম",
+      "দিনাজপুর",
+      "পাবনা",
+      "কলকাতা"
+    ],
+    "correctIndex": 2,
+    "explanation": "মহানায়িকা সুচিত্রা সেন ১৯৩১ সালে বাংলাদেশের পাবনা শহরে জন্মগ্রহণ করেন (তাঁর পৈতৃক নিবাস সিরাজগঞ্জের বেলকুচি/পাবনা)।"
+  },
+  {
+    "id": "nsi-ad-2017-44",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সম্প্রতি বাংলাদেশের কোন অনুষ্ঠানটি জাতিসংঘের ইউনেস্কো সংস্কৃতির ঐতিহ্যের তালিকায় অবস্থিত?",
+    "options": [
+      "রথ যাত্রা",
+      "একুশের বই মেলা",
+      "একুশের প্রভাত ফেরী",
+      "মঙ্গল শোভাযাত্রা"
+    ],
+    "correctIndex": 3,
+    "explanation": "২০১৬ সালে মঙ্গল শোভাযাত্রা ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের তালিকাভুক্ত হয়। পরে ৬ ডিসেম্বর ২০১৭ সিলেটের শীতলপাটিও এ তালিকায় স্থান পায়।"
+  },
+  {
+    "id": "nsi-ad-2017-45",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের সংবিধান ও শাসনব্যবস্থা",
+    "topic": "জাতীয় সংসদ ও নির্বাচন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশের জাতীয় সংসদের আসন কয়টি?",
+    "options": [
+      "৩০০টি",
+      "৩৩০টি",
+      "৩৪৫টি",
+      "৩৫০টি"
+    ],
+    "correctIndex": 3,
+    "explanation": "জাতীয় সংসদের সাধারণ আসন ৩০০টি ও সংরক্ষিত মহিলা আসন ৫০টি—সর্বমোট আসন ৩৫০টি।"
+  },
+  {
+    "id": "nsi-ad-2017-46",
+    "subjectId": "bangladesh",
+    "chapter": "প্রাচীন বাংলা, ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+    "topic": "মহান মুক্তিযুদ্ধ, সেক্টর ও খেতাব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশের জাতীয় দিবস কোনটি?",
+    "options": [
+      "২১ ফেব্রুয়ারি",
+      "২৬ মার্চ",
+      "২১ নভেম্বর",
+      "১৬ ডিসেম্বর"
+    ],
+    "correctIndex": 1,
+    "explanation": "২৬ মার্চ বাংলাদেশের মহান স্বাধীনতা ও জাতীয় দিবস; ১৬ ডিসেম্বর বিজয় দিবস এবং ২১ ফেব্রুয়ারি শহীদ দিবস।"
+  },
+  {
+    "id": "nsi-ad-2017-47",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "জনসংখ্যা, উপজাতি ও প্রত্নতত্ত্ব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "খাসিয়া উপজাতি বাংলাদেশের কোন অঞ্চলে বাস করে?",
+    "options": [
+      "পার্বত্য চট্টগ্রাম",
+      "ময়মনসিংহ",
+      "নেত্রকোনা",
+      "সিলেট"
+    ],
+    "correctIndex": 3,
+    "explanation": "খাসিয়া উপজাতি প্রধানত বাংলাদেশের সিলেট ও মৌলভীবাজার অঞ্চলের পাহাড়ি টিলায় বসবাস করে।"
+  },
+  {
+    "id": "nsi-ad-2017-48",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "মেগা প্রকল্প ও যোগাযোগ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "নির্মাণাধীন পদ্মা সেতুর দৈর্ঘ্য কত হবে?",
+    "options": [
+      "৫.৫ কি.মি.",
+      "৬.১৫ কি.মি.",
+      "৬.২ কি.মি.",
+      "৬.৫ কি.মি."
+    ],
+    "correctIndex": 1,
+    "explanation": "মূল পদ্মা সেতুর দৈর্ঘ্য ৬.১৫ কি.মি. (স্প্যান ৪১টি, পিলার ৪২টি ও পাইল ২৬৪টি)।"
+  },
+  {
+    "id": "nsi-ad-2017-49",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের সংবিধান ও শাসনব্যবস্থা",
+    "topic": "প্রশাসনিক কাঠামো, জেলা ও বিভাগ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশের সর্ববৃহৎ জেলা কোনটি?",
+    "options": [
+      "বান্দরবান",
+      "রাঙামাটি",
+      "ময়মনসিংহ",
+      "কুমিল্লা"
+    ],
+    "correctIndex": 1,
+    "explanation": "আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙামাটি (৬,১১৬ বর্গ কি.মি.) এবং ক্ষুদ্রতম জেলা নারায়ণগঞ্জ।"
+  },
+  {
+    "id": "nsi-ad-2017-50",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "অবস্থান, সীমানা ও পাহাড়-দ্বীপ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশ এশিয়ার কোন অঞ্চলে অবস্থিত?",
+    "options": [
+      "দক্ষিণ-পূর্ব এশিয়া",
+      "দক্ষিণ এশিয়া",
+      "মধ্য এশিয়া",
+      "দক্ষিণ-দক্ষিণ পূর্ব এশিয়া"
+    ],
+    "correctIndex": 1,
+    "explanation": "ভৌগোলিকভাবে বাংলাদেশ দক্ষিণ এশিয়ার একটি স্বাধীন সার্বভৌম রাষ্ট্র।"
+  },
+  {
+    "id": "nsi-ad-2017-51",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "জাতিসংঘ ও এর অঙ্গসংগঠন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "মিলেনিয়াম ডেভেলপমেন্ট গোল (এমডিজি) অর্জনের জন্য কোন সন নির্ধারিত?",
+    "options": [
+      "২০১৫",
+      "২০২০",
+      "২০২৫",
+      "২০৩০"
+    ],
+    "correctIndex": 0,
+    "explanation": "জাতিসংঘের সহস্রাব্দ উন্নয়ন লক্ষ্যমাত্রা (MDG) অর্জনের মেয়াদ ছিল ২০০০–২০১৫ সাল। এরপর ২০১৬–২০৩০ সালের জন্য SDG নির্ধারিত হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-52",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "আল শাবাব কোন দেশের সংগঠন?",
+    "options": [
+      "কুয়েত",
+      "সংযুক্ত আরব আমিরাত",
+      "সোমালিয়া",
+      "নাইজেরিয়া"
+    ],
+    "correctIndex": 2,
+    "explanation": "'আল শাবাব' সোমালিয়া-ভিত্তিক একটি সশস্ত্র জঙ্গি সংগঠন (বোকো হারাম নাইজেরিয়ার)।"
+  },
+  {
+    "id": "nsi-ad-2017-53",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "topic": "আন্তর্জাতিক ক্রীড়া ও অলিম্পিক",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ক্রিকেট বিশ্বকাপে বর্তমান চ্যাম্পিয়ন কে? (২০১৭ সালের প্রশ্ন অনুযায়ী)",
+    "options": [
+      "শ্রীলংকা",
+      "অস্ট্রেলিয়া",
+      "ইংল্যান্ড",
+      "ওয়েস্ট ইন্ডিজ"
+    ],
+    "correctIndex": 1,
+    "explanation": "২০১৭ সালের পরীক্ষা অনুযায়ী ২০১৫ বিশ্বকাপজয়ী চ্যাম্পিয়ন ছিল অস্ট্রেলিয়া। পরবর্তীতে ২০১৯ বিশ্বকাপে ইংল্যান্ড এবং ২০২৩ সালের ১৩তম বিশ্বকাপে পুনরায় অস্ট্রেলিয়া চ্যাম্পিয়ন হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-54",
+    "subjectId": "science_ict",
+    "chapter": "ভূগোল, মহাকাশ ও পরিবেশ বিজ্ঞান",
+    "topic": "সৌরজগৎ, গ্রহ ও মহাকাশ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "নাসা (NASA) কোন ধরনের প্রতিষ্ঠান?",
+    "options": [
+      "বিজ্ঞান গবেষণা",
+      "মহাকাশ গবেষণা",
+      "গোয়েন্দা",
+      "বিশ্ব পরিবেশ"
+    ],
+    "correctIndex": 1,
+    "explanation": "NASA (National Aeronautics and Space Administration) হলো যুক্তরাষ্ট্রের জাতীয় মহাকাশ গবেষণা সংস্থা।"
+  },
+  {
+    "id": "nsi-ad-2017-55",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "প্রণালি, সীমারেখা, সাগর ও নদী",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "GMT মানে কী?",
+    "options": [
+      "Global Mean Time",
+      "Global Main Time",
+      "Greenwich Mean Time",
+      "Greenwich Main Time"
+    ],
+    "correctIndex": 2,
+    "explanation": "GMT-এর পূর্ণরূপ Greenwich Mean Time (বইয়ে মুদ্রণজনিত ভুল ডট ঘ-তে থাকলেও সঠিক উত্তর গ: Greenwich Mean Time)।"
+  },
+  {
+    "id": "nsi-ad-2017-56",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "ন্যাটো, কমনওয়েলথ ও অন্যান্য সংস্থা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ইন্টারপোল-এর সদর দপ্তর কোথায়?",
+    "options": [
+      "রোম",
+      "প্যারিস",
+      "জেনেভা",
+      "নিউইয়র্ক",
+      "লিঁও, ফ্রান্স (বইয়ের নোট অনুযায়ী)"
+    ],
+    "correctIndex": 4,
+    "explanation": "ইন্টারপোল (International Criminal Police Organization)-এর বর্তমান সদর দপ্তর ফ্রান্সের লিঁও (Lyon) শহরে। পূর্বে প্যারিসে থাকায় প্রশ্নপত্রে প্যারিস অপশনে ছিল; বইয়ের নোটেও ফ্রান্সের লিঁও উল্লেখ রয়েছে।"
+  },
+  {
+    "id": "nsi-ad-2017-57",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিশ্বযুদ্ধ ও বিপ্লব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ISIS কোন দেশের সন্ত্রাসী সংগঠন?",
+    "options": [
+      "সিরিয়া",
+      "ইরাক",
+      "ইরাক ও সিরিয়া",
+      "আন্তর্জাতিক"
+    ],
+    "correctIndex": 2,
+    "explanation": "ISIS (Islamic State of Iraq and Syria) মূলত ইরাক ও সিরিয়াভিত্তিক জঙ্গি সংগঠন। (মূল উত্তরপত্রে ইরাক চিহ্নিত হলেও নামানুসারে 'ইরাক ও সিরিয়া' অধিকতর শুদ্ধ)।"
+  },
+  {
+    "id": "nsi-ad-2017-58",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "বিখ্যাত ব্যক্তিত্ব, পুরস্কার ও নোবেল",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রের প্রেসিডেন্ট হিসেবে কবে শপথ নিয়েছেন?",
+    "options": [
+      "১৫ জানুয়ারি ২০১৭",
+      "২০ জানুয়ারি ২০১৭",
+      "২২ জানুয়ারি ২০০৭",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 1,
+    "explanation": "যুক্তরাষ্ট্রের ৪৫তম প্রেসিডেন্ট হিসেবে ডোনাল্ড ট্রাম্প ২০ জানুয়ারি ২০১৭ প্রথমবার শপথ গ্রহণ করেন।"
+  },
+  {
+    "id": "nsi-ad-2017-59",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "সার্ক, আসিয়ান, ওআইসি ও আঞ্চলিক জোট",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "AU কোন মহাদেশের সংগঠন?",
+    "options": [
+      "ইউরোপ",
+      "এশিয়া",
+      "আফ্রিকা",
+      "মধ্যপ্রাচ্য"
+    ],
+    "correctIndex": 2,
+    "explanation": "AU (African Union) আফ্রিকা মহাদেশের ৫৫টি রাষ্ট্রের আঞ্চলিক সংগঠন, যা ২০০২ সালে প্রতিষ্ঠিত হয় (সদর দপ্তর আদ্দিস আবাবা)।"
+  },
+  {
+    "id": "nsi-ad-2017-60",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "ন্যাটো, কমনওয়েলথ ও অন্যান্য সংস্থা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "NATO-এর সদর দপ্তর কোথায়?",
+    "options": [
+      "জার্মানি",
+      "বেলজিয়াম",
+      "ফ্রান্স",
+      "ইতালি"
+    ],
+    "correctIndex": 1,
+    "explanation": "সামরিক জোট NATO ১৯৪৯ সালে প্রতিষ্ঠিত হয় এবং এর সদর দপ্তর বেলজিয়ামের রাজধানী ব্রাসেলসে অবস্থিত।"
+  },
+  {
+    "id": "nsi-ad-2017-61",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "All the logical and mathematical calculation are performed by the computer by its :",
+    "options": [
+      "Mother board",
+      "Memory",
+      "Hard disk",
+      "CPU"
+    ],
+    "correctIndex": 3,
+    "explanation": "কম্পিউটারের সমস্ত গাণিতিক ও যুক্তিমূলক কাজ CPU (Central Processing Unit)-এর ALU অংশের মাধ্যমে সম্পন্ন হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-62",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "সাইবার নিরাপত্তা, ভাইরাস ও ডেটাবেস",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Records are composed of — such as name, address and phone number.",
+    "options": [
+      "Fields",
+      "Bytes",
+      "Information",
+      "Bits"
+    ],
+    "correctIndex": 0,
+    "explanation": "ডেটাবেসে একাধিক কলাম বা Field (যেমন: নাম, ঠিকানা, ফোন নম্বর) মিলিত হয়ে একটি সম্পূর্ণ Record গঠিত হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-63",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "A barcode reader emits —.",
+    "options": [
+      "Sounds",
+      "Commands",
+      "Lights",
+      "Magnetic field"
+    ],
+    "correctIndex": 2,
+    "explanation": "বারকোড রিডার লেজার বা আলোক রশ্মি (Lights) নিক্ষেপ করে সাদা-কালো বার থেকে প্রতিফলিত সংকেত পড়ে।"
+  },
+  {
+    "id": "nsi-ad-2017-64",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "USB stands for :",
+    "options": [
+      "United Serial Bus",
+      "Universal Strategic Bus",
+      "Universal Serial Bus",
+      "Uniterrupted Strategic Bus"
+    ],
+    "correctIndex": 2,
+    "explanation": "USB-এর পূর্ণরূপ Universal Serial Bus।"
+  },
+  {
+    "id": "nsi-ad-2017-65",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "নেটওয়ার্ক টপোলজি, প্রোটোকল ও ডিভাইস",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Wi-Fi means :",
+    "options": [
+      "World Wide Web",
+      "Wireless Fidelity",
+      "Wireless Friendly",
+      "Wireless Free"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wi-Fi বলতে প্রচলিতভাবে Wireless Fidelity বোঝায়, যা তারবিহীন লোকাল এরিয়া নেটওয়ার্ক প্রযুক্তি।"
+  },
+  {
+    "id": "nsi-ad-2017-66",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "ইন্টারনেট, ইমেইল ও ওয়েব প্রযুক্তি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "Which one of the following is not a web browser?",
+    "options": [
+      "Internet Explorer",
+      "Google chrome",
+      "Opera",
+      "Portal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Internet Explorer, Google Chrome ও Opera ওয়েব ব্রাউজার; কিন্তু Portal কোনো ওয়েব ব্রাউজার নয়। (মূল বইতে মুদ্রণ ভুলক্রমে খ দাগানো আছে)।"
+  },
+  {
+    "id": "nsi-ad-2017-67",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "কম্পিউটারের ইতিহাস ও প্রজন্ম",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "কম্পিউটারের জনক কে?",
+    "options": [
+      "প্যাসকেল",
+      "নেপিয়ার",
+      "ব্যাবেজ",
+      "মুনার"
+    ],
+    "correctIndex": 2,
+    "explanation": "চার্লস ব্যাবেজকে আধুনিক কম্পিউটারের জনক বলা হয়। আর আধুনিক কম্পিউটার আবিষ্কারক হিসেবে হাওয়ার্ড এইচ আইকিনের নামও উল্লেখ্য।"
+  },
+  {
+    "id": "nsi-ad-2017-68",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "ইন্টারনেট, ইমেইল ও ওয়েব প্রযুক্তি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "মোবাইল কমিউনিকেশনে 4G এর ক্ষেত্রে 3G এর তুলনায় অতিরিক্ত বৈশিষ্ট্য কী?",
+    "options": [
+      "ভয়েস টেলিফোনি",
+      "মোবাইল টিভি",
+      "ব্রডব্যান্ড",
+      "ইন্টারনেট সেবা"
+    ],
+    "correctIndex": 2,
+    "explanation": "4G (Fourth Generation) নেটওয়ার্কের প্রধান অতিরিক্ত বৈশিষ্ট্য হলো আল্ট্রা-ব্রডব্যান্ড (Broadband) গতিসম্পন্ন ইন্টারনেট ও ডেটা ট্রান্সফার সুবিধা।"
+  },
+  {
+    "id": "nsi-ad-2017-69",
+    "subjectId": "science_ict",
+    "chapter": "ইন্টারনেট, নেটওয়ার্কিং ও সাইবার নিরাপত্তা",
+    "topic": "নেটওয়ার্ক টপোলজি, প্রোটোকল ও ডিভাইস",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "কম্পিউটারে ইন্টারনেট সংযোগের জন্য কীসের প্রয়োজন?",
+    "options": [
+      "পেন ড্রাইভ",
+      "ডিভিডি রম ড্রাইভ",
+      "মডেম",
+      "কোনোটি নয়"
+    ],
+    "correctIndex": 2,
+    "explanation": "কম্পিউটারে ইন্টারনেট সংযোগ স্থাপনের জন্য মডেম (Modem—Modulator-Demodulator) বা রাউটারের প্রয়োজন হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-70",
+    "subjectId": "science_ict",
+    "chapter": "কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার",
+    "topic": "ইনপুট-আউটপুট ও মেমোরি (RAM/ROM)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'কম্পিউটার মেমোরি' বলতে কী বুঝায়?",
+    "options": [
+      "কম্পিউটার ব্রেইন",
+      "তথ্য সংগ্রহের স্থান",
+      "কম্পিউটার সফটওয়্যার",
+      "কোনোটি নয়"
+    ],
+    "correctIndex": 1,
+    "explanation": "কম্পিউটার মেমোরি হলো তথ্য বা ডেটা ও নির্দেশাবলি অস্থায়ী বা স্থায়ীভাবে সংরক্ষণের (তথ্য সংগ্রহের) স্থান।"
+  },
+  {
+    "id": "nsi-ad-2017-71",
+    "subjectId": "math",
+    "chapter": "ঐকিক নিয়ম, সময়-কাজ ও গতিবেগ",
+    "topic": "পিতা-পুত্র ও বয়স",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 37,
+    "pdfPageRef": "পৃষ্ঠা 37 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "পিতার বয়স পুত্রের বয়স অপেক্ষা ৩২ বছর বেশি। পিতার বয়স ৬২ হলে পুত্রের বয়স কত?",
+    "options": [
+      "২৫",
+      "৩০",
+      "৩৫",
+      "৪০"
+    ],
+    "correctIndex": 1,
+    "explanation": "ধরি, পুত্রের বয়স = x বছর। তাহলে পিতার বয়স = x + ৩২। প্রশ্নমতে, x + ৩২ = ৬২ ⇒ x = ৬২ - ৩২ = ৩০ বছর।"
+  },
+  {
+    "id": "nsi-ad-2017-72",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "ল.সা.গু ও গ.সা.গু",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "কোনো বাহিনীতে যদি আরো ১১ জন সদস্য নিয়োগ করা যেত, তবে তাদেরকে ২০, ৩০, ৪০, ৫০ ও ৬০ সারিতে দাঁড় করানো যেত। ঐ বাহিনীতে সদস্য সংখ্যা কত ছিল?",
+    "options": [
+      "৬৯১",
+      "৫৮১",
+      "৫৮৯",
+      "৫৭৯"
+    ],
+    "correctIndex": 2,
+    "explanation": "২০, ৩০, ৪০, ৫০ ও ৬০-এর ল.সা.গু = ৬০০। (প্রশ্নের বইয়ে ৩০-এর স্থলে মুদ্রণজনিত ২০ লেখা থাকলেও ল.সা.গু-তে ৩০ ধরা হয়েছে)। অতএব বাহিনীতে সদস্য ছিল = (৬০০ - ১১) = ৫৮৯ জন।"
+  },
+  {
+    "id": "nsi-ad-2017-73",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "ল.সা.গু ও গ.সা.গু",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "দুটি সংখ্যার গ.সা.গু এবং ল.সা.গু যথাক্রমে ২ এবং ৩৬০। একটি সংখ্যা ১০ হলে অপর সংখ্যাটি কত?",
+    "options": [
+      "২৪",
+      "৪৮",
+      "৬০",
+      "৭২"
+    ],
+    "correctIndex": 3,
+    "explanation": "আমরা জানি, অপর সংখ্যা = (ল.সা.গু × গ.সা.গু) ÷ একটি সংখ্যা = (৩৬০ × ২) ÷ ১০ = ৭২।"
+  },
+  {
+    "id": "nsi-ad-2017-74",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "শতকরা (Percentage)",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "চালের দাম ২৫ ভাগ বেড়ে যাওয়ায় এক ব্যক্তি চালের ব্যবহার কমালো যেন তার সাংসারিক ব্যয় অপরিবর্তিত থাকে। তিনি চালের ব্যবহার শতকরা কত কমালেন?",
+    "options": [
+      "২০%",
+      "১৬%",
+      "১৮%",
+      "১৫%"
+    ],
+    "correctIndex": 0,
+    "explanation": "ব্যবহার কমাতে হবে = {২৫ ÷ (১০০ + ২৫)} × ১০০% = (২৫ ÷ ১২৫) × ১০০% = ২০%।"
+  },
+  {
+    "id": "nsi-ad-2017-75",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "গড় ও অনুপাত-সমানুপাত",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "দুটি সংখ্যার অনুপাত ৫ : ৮। উভয়ের সাথে ২ যোগ করলে অনুপাতটি ২ : ৩ হয়। সংখ্যা দুটি কী কী?",
+    "options": [
+      "৭ এবং ১১",
+      "১২ এবং ১৮",
+      "১০ এবং ১৪",
+      "১০ এবং ১৬"
+    ],
+    "correctIndex": 3,
+    "explanation": "ধরি সংখ্যা দুটি ৫x ও ৮x। প্রশ্নমতে, (৫x + ২)/(৮x + ২) = ২/৩ ⇒ ১৬x + ৪ = ১৫x + ৬ ⇒ x = ২। অতএব সংখ্যা দুটি ৫×২ = ১০ এবং ৮×২ = ১৬।"
+  },
+  {
+    "id": "nsi-ad-2017-76",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "x + 1/x = √3 হলে x³ + 1/x³ এর মান কত?",
+    "options": [
+      "২",
+      "৪",
+      "০",
+      "৬"
+    ],
+    "correctIndex": 2,
+    "explanation": "x³ + 1/x³ = (x + 1/x)³ - 3·x·(1/x)(x + 1/x) = (√3)³ - 3√3 = 3√3 - 3√3 = 0।"
+  },
+  {
+    "id": "nsi-ad-2017-77",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "সমীকরণ ও অসমতা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "x > y এবং xy < 0 হলে নিচের কোনটি ঋণাত্মক হবে?",
+    "options": [
+      "x",
+      "y",
+      "x - y",
+      "x² - y²"
+    ],
+    "correctIndex": 1,
+    "explanation": "xy < 0 অর্থাৎ x ও y বিপরীত চিহ্নযুক্ত। যেহেতু x > y, তাই অবশ্যই x ধনাত্মক এবং ছোট সংখ্যা y ঋণাত্মক।"
+  },
+  {
+    "id": "nsi-ad-2017-78",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "topic": "চতুর্ভুজ, বহুভুজ ও বৃত্ত",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "১৩ সে.মি. ব্যাসার্ধের বৃত্তের কেন্দ্র হতে ৫ সে.মি. দূরত্বে অবস্থিত জ্যা-এর দৈর্ঘ্য কত?",
+    "options": [
+      "১২ সে.মি.",
+      "২৪ সে.মি.",
+      "১৬ সে.মি.",
+      "১৮ সে.মি."
+    ],
+    "correctIndex": 1,
+    "explanation": "জ্যা-এর অর্ধেক = √(১৩² - ৫²) = √(১৬৯ - ২৫) = √১৪৪ = ১২ সে.মি.। সুতরাং সম্পূর্ণ জ্যা-এর দৈর্ঘ্য = ১২ × ২ = ২৪ সে.মি.।"
+  },
+  {
+    "id": "nsi-ad-2017-79",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "topic": "চতুর্ভুজ, বহুভুজ ও বৃত্ত",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বৃত্তের পরিধি ও ব্যাসের অনুপাত কত?",
+    "options": [
+      "২০/৭",
+      "২২/৭",
+      "৭/২২",
+      "২৫/৯"
+    ],
+    "correctIndex": 1,
+    "explanation": "যেকোনো বৃত্তের পরিধি (2πr) ও ব্যাসের (2r) অনুপাত সর্বদা π, যার আসন্ন মান ২২/৭।"
+  },
+  {
+    "id": "nsi-ad-2017-80",
+    "subjectId": "math",
+    "chapter": "সংখ্যা, ল.সা.গু–গ.সা.গু ও বিভাজ্যতা",
+    "topic": "সংখ্যা পদ্ধতি ও মৌলিক সংখ্যা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "√2 সংখ্যাটি কোন ধরনের সংখ্যা?",
+    "options": [
+      "মূলদ",
+      "অমূলদ",
+      "জটিল",
+      "বাস্তব"
+    ],
+    "correctIndex": 1,
+    "explanation": "পূর্ণবর্গ নয় এমন যেকোনো স্বাভাবিক সংখ্যার বর্গমূল একটি অমূলদ (Irrational) সংখ্যা। তাই √2 অমূলদ সংখ্যা।"
+  },
+  {
+    "id": "nsi-ad-2017-81",
+    "subjectId": "math",
+    "chapter": "শতকরা, সুদকষা ও লাভ-ক্ষতি",
+    "topic": "সরল ও চক্রবৃদ্ধি মুনাফা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 38,
+    "pdfPageRef": "পৃষ্ঠা 38 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "শতকরা বার্ষিক যে হারে কোনো মূলধন ৬ বছরে সুদেমূলে দ্বিগুণ হয় সেই হারে কত টাকা ৪ বছরে সুদেমূলে ২০৫০ টাকা হবে?",
+    "options": [
+      "১২২৫",
+      "১২৩০",
+      "১২৪০",
+      "১২৪৫"
+    ],
+    "correctIndex": 1,
+    "explanation": "৬ বছরে সুদেমূলে দ্বিগুণ ⇒ সুদ = মূলধন, তাই r = ১০০/৬ %। ৪ বছরে ১০০ টাকার সুদ = ৪ × (১০০/৬) = ২০০/৩ টাকা ⇒ সুদে-মূলে = ৫০০/৩ টাকা। সুতরাং মূলধন = (২০৫০ × ৩ × ১০০) ÷ ৫০০ = ১২৩০ টাকা।"
+  },
+  {
+    "id": "nsi-ad-2017-82",
+    "subjectId": "math",
+    "chapter": "জ্যামিতি ও পরিমিতি",
+    "topic": "চতুর্ভুজ, বহুভুজ ও বৃত্ত",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "একটি রম্বসের প্রতিটি বাহুর দৈর্ঘ্য ১৩ সে.মি., ১টি কর্ণের দৈর্ঘ্য ২৪ সে.মি. হলে রম্বসটির অপর কর্ণের দৈর্ঘ্য কত?",
+    "options": [
+      "৮ সে.মি.",
+      "১০ সে.মি.",
+      "১৫ সে.মি.",
+      "২২ সে.মি."
+    ],
+    "correctIndex": 1,
+    "explanation": "রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে। অর্ধেক কর্ণ = ১২ সে.মি.। অপর অর্ধেক কর্ণ = √(১৩² - ১২²) = ৫ সে.মি.। অতএব অপর কর্ণ = ৫ × ২ = ১০ সে.মি.।"
+  },
+  {
+    "id": "nsi-ad-2017-83",
+    "subjectId": "math",
+    "chapter": "বীজগণিত ও সূচক-লগারিদম",
+    "topic": "মান নির্ণয় ও উৎপাদক",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "x⁴ - x² + 1 = 0 হলে, x² + 1/x² এর মান কত?",
+    "options": [
+      "১",
+      "√2",
+      "২",
+      "৩"
+    ],
+    "correctIndex": 0,
+    "explanation": "x⁴ + 1 = x² ⇒ উভয় পক্ষকে x² দ্বারা ভাগ করলে পাই x² + 1/x² = ১।"
+  },
+  {
+    "id": "nsi-ad-2017-84",
+    "subjectId": "science_ict",
+    "chapter": "ভূগোল, মহাকাশ ও পরিবেশ বিজ্ঞান",
+    "topic": "সৌরজগৎ, গ্রহ ও মহাকাশ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সৌরজগতের কোন গ্রহের উপগ্রহ নেই?",
+    "options": [
+      "বুধ",
+      "পৃথিবী",
+      "শনি",
+      "বৃহস্পতি"
+    ],
+    "correctIndex": 0,
+    "explanation": "সৌরজগতের বুধ ও শুক্র এই দুটি গ্রহের কোনো প্রাকৃতিক উপগ্রহ নেই।"
+  },
+  {
+    "id": "nsi-ad-2017-85",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের ভূগোল, নদ-নদী ও সম্পদ",
+    "topic": "জনসংখ্যা, উপজাতি ও প্রত্নতত্ত্ব",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বরেন্দ্র মিউজিয়াম কোথায় অবস্থিত?",
+    "options": [
+      "রংপুর",
+      "বগুড়া",
+      "রাজশাহী",
+      "দিনাজপুর"
+    ],
+    "correctIndex": 2,
+    "explanation": "দেশের প্রাচীনতম জাদুঘর 'বরেন্দ্র গবেষণা জাদুঘর' ১৯১০ সালে রাজশাহী শহরে প্রতিষ্ঠিত হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-86",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "মহাদেশ, দেশ, রাজধানী ও মুদ্রা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সুমাত্রা দ্বীপ কোন দেশের অংশ?",
+    "options": [
+      "ফিলিপাইন",
+      "থাইল্যান্ড",
+      "ইন্দোনেশিয়া",
+      "মালয়েশিয়া"
+    ],
+    "correctIndex": 2,
+    "explanation": "সুমাত্রা দ্বীপ ইন্দোনেশিয়ার অন্তর্গত অন্যতম বৃহৎ দ্বীপ।"
+  },
+  {
+    "id": "nsi-ad-2017-87",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "প্রণালি, সীমারেখা, সাগর ও নদী",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "'গুয়ানতানামো বে' কোথায় অবস্থিত?",
+    "options": [
+      "কানাডা",
+      "কিউবা",
+      "ইরাক",
+      "যুক্তরাষ্ট্র"
+    ],
+    "correctIndex": 1,
+    "explanation": "'গুয়ানতানামো বে' ভৌগোলিকভাবে কিউবায় অবস্থিত (যেখানে মার্কিন যুক্তরাষ্ট্রের সামরিক ঘাঁটি ও বন্দিশিবির রয়েছে)।"
+  },
+  {
+    "id": "nsi-ad-2017-88",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "প্রণালি, সীমারেখা, সাগর ও নদী",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "দক্ষিণ ও উত্তর আমেরিকা কোন প্রবাহের দ্বারা সংযুক্ত?",
+    "options": [
+      "পানামা খাল",
+      "আটলান্টিক মহাসাগর",
+      "প্রশান্ত মহাসাগর",
+      "সুয়েজ খাল"
+    ],
+    "correctIndex": 0,
+    "explanation": "পানামা যোজক ও পানামা খালের মাধ্যমে উত্তর ও দক্ষিণ আমেরিকার মধ্যে সামুদ্রিক ও ভৌগোলিক সংযোগ/বিভাজন রয়েছে (মূল প্রশ্নপত্রে উত্তর ক চিহ্নিত)।"
+  },
+  {
+    "id": "nsi-ad-2017-89",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ভূগোল, প্রণালি ও রাজধানী-মুদ্রা",
+    "topic": "মহাদেশ, দেশ, রাজধানী ও মুদ্রা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "এশিয়ার হিন্দু রাষ্ট্র কোনটি?",
+    "options": [
+      "ভারত",
+      "শ্রীলংকা",
+      "নেপাল",
+      "ভুটান"
+    ],
+    "correctIndex": 2,
+    "explanation": "১৯৬২ সালের সংবিধানে নেপাল ছিল বিশ্বের একমাত্র সাংবিধানিক হিন্দু রাষ্ট্র; পরে ১৮ মে ২০১৬ (ও ২০০৮-এর অন্তর্বর্তী ঘোষণায়) নেপাল ধর্মনিরপেক্ষ রাষ্ট্র হিসেবে ঘোষিত হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-90",
+    "subjectId": "science_ict",
+    "chapter": "ভূগোল, মহাকাশ ও পরিবেশ বিজ্ঞান",
+    "topic": "শক্তি, নবায়নযোগ্য উৎস ও পরিবেশ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "নবায়নযোগ্য জ্বালানি কোনটি?",
+    "options": [
+      "পরমাণু শক্তি",
+      "কয়লা",
+      "পেট্রোল",
+      "প্রাকৃতিক গ্যাস"
+    ],
+    "correctIndex": 0,
+    "explanation": "জীবাশ্ম জ্বালানি (কয়লা, পেট্রোল, প্রাকৃতিক গ্যাস) অনবায়নযোগ্য হওয়ায় প্রশ্নপত্রে 'পরমাণু শক্তি' উত্তর হিসেবে নেওয়া হয়েছে; যদিও প্রকৃতপক্ষে সৌর, বায়ু ও জলবিদ্যুৎ হলো আদর্শ নবায়নযোগ্য জ্বালানি।"
+  },
+  {
+    "id": "nsi-ad-2017-91",
+    "subjectId": "science_ict",
+    "chapter": "জীববিজ্ঞান, মানবদেহ ও পুষ্টি",
+    "topic": "রোগব্যাধি, ভিটামিন ও পুষ্টি",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "জিকা ভাইরাস ছড়ায় কীসের মাধ্যমে?",
+    "options": [
+      "মশা",
+      "মাছি",
+      "পানি",
+      "বাতাস"
+    ],
+    "correctIndex": 0,
+    "explanation": "জিকা ভাইরাস মূলত এডিস ইজিপ্টি (Aedes aegypti) প্রজাতির মশার কামড়ে ছড়ায়।"
+  },
+  {
+    "id": "nsi-ad-2017-92",
+    "subjectId": "international",
+    "chapter": "আন্তর্জাতিক সংস্থা ও জোট",
+    "topic": "জাতিসংঘ ও এর অঙ্গসংগঠন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "টেকসই উন্নয়ন লক্ষ্যমাত্রা (এসডিজি) অর্জনের সময়কাল কত?",
+    "options": [
+      "২০১০–২০১৫ সাল",
+      "২০২০–২০৩০ সাল",
+      "২০১৬–২০৩০ সাল",
+      "২০১৬–২০৩৬ সাল"
+    ],
+    "correctIndex": 2,
+    "explanation": "জাতিসংঘ ঘোষিত ১৭টি লক্ষ্যমাত্রাসম্পন্ন টেকসই উন্নয়ন লক্ষ্যমাত্রা (SDG)-এর সময়কাল ২০১৬ থেকে ২০৩০ সাল।"
+  },
+  {
+    "id": "nsi-ad-2017-93",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "topic": "বিশ্ব বাণিজ্য ও পরিবেশ সম্মেলন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "সর্বশেষ (২০১৭ সালে) বিশ্ব জলবায়ু সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+    "options": [
+      "নিউজিল্যান্ড",
+      "নেদারল্যান্ডস",
+      "ফিনল্যান্ড",
+      "সুইজারল্যান্ড",
+      "জার্মানির বন শহর (প্রকৃত উত্তর — COP23)"
+    ],
+    "correctIndex": 4,
+    "explanation": "২০১৭ সালে জাতিসংঘের ২৩তম বিশ্ব জলবায়ু সম্মেলন (COP23) ফিজির সভাপতিত্বে জার্মানির বন শহরে অনুষ্ঠিত হয়। মূল প্রশ্নপত্রের ক-ঘ বিকল্পগুলোর কোনোটিই সঠিক নয়।"
+  },
+  {
+    "id": "nsi-ad-2017-94",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "দেশের সার্বিক উন্নয়ন নির্ভর করে — এর উপর।",
+    "options": [
+      "শিক্ষাব্যবস্থা",
+      "অর্থনৈতিক ব্যবস্থা",
+      "যোগাযোগ ব্যবস্থা",
+      "চিকিৎসা ব্যবস্থা"
+    ],
+    "correctIndex": 0,
+    "explanation": "মানবসম্পদ গঠন ও দেশের সার্বিক টেকসই উন্নয়ন মূলত সুষ্ঠু শিক্ষাব্যবস্থার উপর নির্ভর করে।"
+  },
+  {
+    "id": "nsi-ad-2017-95",
+    "subjectId": "international",
+    "chapter": "বিশ্ব ইতিহাস, রাজনীতি ও চুক্তি",
+    "topic": "আন্তর্জাতিক চুক্তি ও সনদ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বিশ্বের সবচেয়ে বড় সংবিধান কোন দেশের?",
+    "options": [
+      "যুক্তরাষ্ট্র",
+      "যুক্তরাজ্য",
+      "রাশিয়া",
+      "কোনোটিই নয়"
+    ],
+    "correctIndex": 3,
+    "explanation": "বিশ্বের সবচেয়ে বড় লিখিত সংবিধান ভারতের (বিকল্পে না থাকায় উত্তর: কোনোটিই নয়)। এবং সবচেয়ে ছোট লিখিত সংবিধান যুক্তরাষ্ট্রের।"
+  },
+  {
+    "id": "nsi-ad-2017-96",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের সংবিধান ও শাসনব্যবস্থা",
+    "topic": "নিরাপত্তা, এনএসআই ও প্রতিরক্ষা",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বর্তমান সরকারের 'জিরো টলারেন্স' নীতি ঘোষণা করা হয়েছে কীসের বিরুদ্ধে?",
+    "options": [
+      "সন্ত্রাস ও জঙ্গিবাদ",
+      "সন্ত্রাসবাদ",
+      "ধর্মীয় উগ্রবাদ",
+      "সাম্প্রদায়িক দাঙ্গাবাদ"
+    ],
+    "correctIndex": 0,
+    "explanation": "রাষ্ট্রীয় নিরাপত্তা ও শান্তিশৃঙ্খলা রক্ষায় সরকার সন্ত্রাস ও জঙ্গিবাদের বিরুদ্ধে 'জিরো টলারেন্স' নীতি ঘোষণা করেছে।"
+  },
+  {
+    "id": "nsi-ad-2017-97",
+    "subjectId": "bangladesh",
+    "chapter": "অর্থনীতি, ব্যাংকিং ও মেগা প্রকল্প",
+    "topic": "জাতীয় পুরস্কার, সংস্কৃতি ও ক্রীড়া",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "শিক্ষাপ্রতিষ্ঠানে জাতীয় সংগীত পরিবেশনা বাধ্যতামূলক করা হয়েছে কোন চেতনায়?",
+    "options": [
+      "শৃঙ্খলা উন্নতিকল্পে",
+      "দেশীয় সাংস্কৃতিক ঐতিহ্য রক্ষায়",
+      "দেশাত্মবোধ সৃষ্টির লক্ষ্যে",
+      "সু-নাগরিক হিসেবে গড়ে তোলার লক্ষ্যে"
+    ],
+    "correctIndex": 2,
+    "explanation": "শিক্ষার্থীদের মনে দেশপ্রেম ও দেশাত্মবোধ সৃষ্টির লক্ষ্যে শিক্ষাপ্রতিষ্ঠানে জাতীয় সংগীত পরিবেশন বাধ্যতামূলক করা হয়েছে।"
+  },
+  {
+    "id": "nsi-ad-2017-98",
+    "subjectId": "bangladesh",
+    "chapter": "বাংলাদেশের সংবিধান ও শাসনব্যবস্থা",
+    "topic": "প্রশাসনিক কাঠামো, জেলা ও বিভাগ",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বাংলাদেশে বিসিএস ক্যাডার সার্ভিসে ক্যাডারের সংখ্যা কয়টি?",
+    "options": [
+      "২৭",
+      "৩০",
+      "২৮",
+      "২৯",
+      "২৬টি (বর্তমান)"
+    ],
+    "correctIndex": 4,
+    "explanation": "২০১৭ সালের প্রশ্ন অনুযায়ী বিসিএস ক্যাডার ছিল ২৭টি (২০০৭ সালে ২৮টি ছিল, ২০১৪ সালে টেলিকমিউনিকেশন বিলুপ্ত হয়ে ২৭টি হয় এবং ১৩ নভেম্বর ২০১৮ ইকোনমিক ক্যাডার একীভূত হওয়ায় বর্তমানে ক্যাডার সংখ্যা ২৬টি)।"
+  },
+  {
+    "id": "nsi-ad-2017-99",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "topic": "আন্তর্জাতিক ক্রীড়া ও অলিম্পিক",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "বিশ্বকাপ ফুটবলে সর্বশেষ বিজয়ী দেশ কোনটি? (২০১৭ সালের প্রশ্ন অনুযায়ী)",
+    "options": [
+      "ইতালি",
+      "জার্মানি",
+      "আর্জেন্টিনা",
+      "ব্রাজিল"
+    ],
+    "correctIndex": 1,
+    "explanation": "২০১৭ সালের পরীক্ষা অনুযায়ী সর্বশেষ (২০১৪) বিশ্বকাপ জয়ী জার্মানি। পরবর্তীতে ২০১৮ সালে ফ্রান্স এবং ২০২২ সালে কাতার বিশ্বকাপে আর্জেন্টিনা চ্যাম্পিয়ন হয়।"
+  },
+  {
+    "id": "nsi-ad-2017-100",
+    "subjectId": "international",
+    "chapter": "বৈশ্বিক অর্থনীতি, সাম্প্রতিক ও খেলাধুলা",
+    "topic": "বিশ্ব বাণিজ্য ও পরিবেশ সম্মেলন",
+    "examSet": "এনএসআই সহকারী পরিচালক ২০১৭",
+    "examDate": "০৩.০২.২০১৭",
+    "pdfPage": 39,
+    "pdfPageRef": "পৃষ্ঠা 39 (সহকারী পরিচালক ২০১৭)",
+    "questionFormat": "mcq",
+    "question": "ট্রান্স প্যাসিফিক পার্টনারশিপ (টিপিপি)-এর সম্ভাব্য নতুন নাম কী?",
+    "options": [
+      "টিপিপি১",
+      "টিপিপি১২",
+      "টিপিপি মাইনাস১",
+      "কোনোটিই নয়",
+      "টিপিপি ১২ মাইনাস ১ (বইয়ের নোট অনুযায়ী)"
+    ],
+    "correctIndex": 3,
+    "explanation": "মূল উত্তরপত্রে 'কোনোটিই নয়' চিহ্নিত করা হয়েছে এবং বইয়ের নোটে উল্লেখ আছে—টিপিপি-এর সম্ভাব্য নতুন নাম 'টিপিপি ১২ মাইনাস ১' (যুক্তরাষ্ট্র বেরিয়ে যাওয়ার পর ১১ দেশের CPTPP)।"
+  }
+]
